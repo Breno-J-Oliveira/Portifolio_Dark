@@ -8,7 +8,7 @@
 
 Projetos acadêmicos e pessoais, tecnologias, trajetória e currículo em um site estático.
 
-[Projetos](#projetos-em-destaque) · [Arquitetura](#arquitetura) · [Executar localmente](#executar-localmente) · [Contato](#contato)
+[**Site ao vivo**](https://breno-j-oliveira.github.io/Portifolio_Dark/) · [Projetos](#projetos-em-destaque) · [Arquitetura](#arquitetura) · [Executar localmente](#executar-localmente) · [Contato](#contato)
 
 </div>
 
@@ -73,7 +73,7 @@ Para atualizar as páginas depois de editar os dados ou os modelos:
 python -B scripts/rebuild.py
 ```
 
-Os arquivos HTML gerados podem ser servidos diretamente pelo GitHub Pages. O endereço canônico esperado é `https://breno-j-oliveira.github.io/Portifolio_Dark/`.
+O GitHub Pages publica os arquivos gerados da raiz da branch `main`. [Abra o portfólio publicado](https://breno-j-oliveira.github.io/Portifolio_Dark/).
 
 ## Contato
 

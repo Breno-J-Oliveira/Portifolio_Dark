@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://breno-j-oliveira.github.io/Portifolio_Dark/sitemap.xml

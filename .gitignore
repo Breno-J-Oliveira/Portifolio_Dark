@@ -1,0 +1,63 @@
+# ============================================
+#  .gitignore — Portfólio Breno J. Oliveira
+#  Última atualização: Outubro 2026
+# ============================================
+
+# ── Ambiente / segredos ──────────────────────
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+**/keys/
+
+# ── Arquivos internos (não publicar) ────────
+.devin/
+planejamento.md
+claude.md
+
+# ── Pasta de projetos separados (repos próprios) ──
+/projetos/
+
+# ── Backups / temporários ───────────────────
+*.v1
+BACKUP/
+prototipo.html
+.DS_Store
+Thumbs.db
+*.log
+
+# ── Dependências / builds dos projetos ──────
+**/node_modules/
+**/vendor/
+**/dist/
+**/build/
+
+# ── IDE / Editores ──────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Sistema operacional ─────────────────────
+desktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+._*
+
+# ── Dados sensíveis do portfólio ────────────
+assets/fotos/
+assets/audio/
+assets/curriculo.pdf
+# Foto escolhida para o portfólio público
+!assets/fotos/
+assets/fotos/*
+!assets/fotos/breno.png
+
+# Evidências locais de verificação
+output/
+.playwright-cli/

@@ -15,6 +15,7 @@
   window.PORTFOLIO_CERTIFICATES = [
   {
     "id": "senai",
+    "highlight": true,
     "rarity": "legendary",
     "kind": "Diploma técnico",
     "emblem": "SENAI",
@@ -72,7 +73,6 @@
   {
     "id": "info-avancada",
     "rarity": "legendary",
-    "highlight": true,
     "kind": "Curso livre",
     "emblem": "INFO",
     "emblemRing": "INFORMÁTICA AVANÇADA · CERTIFICADO ·",

@@ -374,13 +374,13 @@ function projectPage(p, idx) {
   <link rel="stylesheet" href="src/app/styles/shell.css">
   <link rel="stylesheet" href="src/app/styles/features.css?v=mono2">
   <link rel="stylesheet" href="src/app/styles/case.css?v=mono2">
-  <link rel="stylesheet" href="src/app/styles/responsive.css?v=mono2">
+  <link rel="stylesheet" href="src/app/styles/responsive.css?v=phone2">
   ${scripts}
   ${langScripts(rp)}
   <script src="src/shared/lib/render.js" defer></script>
   <script src="src/features/projects/playground.js" defer></script>
   <script src="src/shared/lib/track.js" defer></script>
-  <script src="src/shared/lib/motion.js?v=mono2" defer></script>
+  <script src="src/shared/lib/motion.js?v=phone2" defer></script>
   ${analyticsTag()}
 </head>
 <body class="page-case">

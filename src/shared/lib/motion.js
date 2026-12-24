@@ -29,6 +29,7 @@
   /* ---------- preloader e início da orquestração ---------- */
   var pre = $("#preloader"), bar = $("#preloader-bar"), pct = $("#preloader-pct"), word = $("#pl-word");
   var started = false;
+  var skipIntro = RM || !pre || location.hash || matchMedia("(max-width: 700px)").matches;
   if (!RM && "IntersectionObserver" in window) {
     var ruleObserver = new IntersectionObserver(function (entries, observer) {
       entries.forEach(function (entry) {
@@ -51,10 +52,10 @@
       initReveals();
       startTyping();
       if (pre) pre.style.display = "none";
-    }, RM || location.hash || !pre ? 0 : 540);
+    }, skipIntro ? 0 : 540);
   }
 
-  if (RM || !pre || location.hash) {
+  if (skipIntro) {
     start();
   } else {
     var t0 = performance.now(), MIN = 840, fontsOk = false;
@@ -81,7 +82,7 @@
     if (!el) return;
     var words;
     try { words = JSON.parse(el.dataset.words); } catch (e) { words = [el.textContent]; }
-    if (RM) { el.textContent = words[0]; return; }
+    if (RM || matchMedia("(max-width:700px)").matches) { el.textContent = words[0]; return; }
     var w = 0, i = 0, del = false;
     el.textContent = "";
     function step() {
@@ -353,6 +354,9 @@
     if (open) menu.removeAttribute("inert"); else menu.setAttribute("inert", "");
   }
   if (mbtn && menu) {
+    if (header) header.addEventListener("click", function (event) {
+      if (event.target.closest("a") && doc.classList.contains("menu-open")) setMenu(false);
+    });
     mbtn.addEventListener("click", function () { setMenu(!doc.classList.contains("menu-open")); });
     menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && doc.classList.contains("menu-open")) { setMenu(false); mbtn.focus(); } });
@@ -395,4 +399,149 @@
   }
   window.addEventListener("scroll", updateBar, { passive: true });
   updateBar();
+})();
+
+/* Navegação compacta para telas de toque. */
+(function () {
+  "use strict";
+  var phone = matchMedia("(max-width: 700px)");
+  var english = document.documentElement.lang.startsWith("en");
+  var featured = document.getElementById("pfeat");
+  function button(label, text) {
+    var el = document.createElement("button");
+    el.type = "button";
+    el.setAttribute("aria-label", label);
+    el.textContent = text;
+    return el;
+  }
+  function projects() {
+    if (!featured) return;
+    var controls = featured.querySelector(".slide-nav");
+    if (controls) controls.remove();
+    var rail = featured.querySelector(".show-grid");
+    if (!rail) return;
+    rail.onscroll = null;
+    if (!phone.matches || rail.children.length < 2) return;
+    var label = featured.querySelector(".sec-label");
+    if (!label) return;
+    controls = document.createElement("div");
+    controls.className = "slide-nav";
+    var back = button(english ? "Previous project" : "Projeto anterior", "←");
+    var next = button(english ? "Next project" : "Próximo projeto", "→");
+    var count = document.createElement("span");
+    count.setAttribute("aria-live", "polite");
+    controls.append(back, count, next);
+    label.append(controls);
+    var index = 0;
+    function update() {
+      var step = rail.children[1].offsetLeft - rail.firstElementChild.offsetLeft;
+      index = Math.max(0, Math.min(rail.children.length - 1, Math.round(rail.scrollLeft / step) || 0));
+      count.textContent = (index + 1) + " / " + rail.children.length;
+      back.disabled = index === 0;
+      next.disabled = index === rail.children.length - 1;
+    }
+    function move(delta) {
+      var target = rail.children[index + delta];
+      if (target) rail.scrollTo({left: target.offsetLeft - rail.firstElementChild.offsetLeft});
+    }
+    back.onclick = function () { move(-1); };
+    next.onclick = function () { move(1); };
+    rail.onscroll = update;
+    update();
+  }
+  var search = document.querySelector("#ferramentas input[type=search]");
+  function syncSearch() {
+    if (!phone.matches || !search) return;
+    document.querySelectorAll("#bento .skill-toggle").forEach(function (toggle) {
+      var card = toggle.closest(".bento-card");
+      var open = !!search.value.trim() && !card.hidden || toggle.dataset.manual === "true";
+      card.classList.toggle("folded", !open);
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+  }
+  if (search) search.addEventListener("input", syncSearch);
+
+  var graph = document.querySelector("#gh-app .gh-grid");
+  function activity() {
+    if (!graph) return;
+    var trigger = document.querySelector(".activity-toggle");
+    if (!phone.matches) {
+      if (trigger) trigger.remove();
+      graph.classList.remove("folded");
+      return;
+    }
+    if (trigger) return;
+    trigger = document.createElement("button");
+    trigger.type = "button";
+    trigger.className = "activity-toggle";
+    graph.before(trigger);
+    function expand(open) {
+      graph.classList.toggle("folded", !open);
+      trigger.setAttribute("aria-expanded", String(open));
+      trigger.textContent = open ? (english ? "Hide GitHub details" : "Ocultar detalhes do GitHub") :
+        (english ? "View GitHub charts and activity" : "Ver gráficos e atividade do GitHub");
+    }
+    trigger.onclick = function () { expand(graph.classList.contains("folded")); };
+    expand(false);
+  }
+  // Os nomes completos continuam disponíveis na busca e no painel aberto.
+  var categories = {
+    languages: ["Linguagens", "Languages", "M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"],
+    frameworks: ["Frameworks", "Frameworks", "M12 2l10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"],
+    database: ["Banco de dados", "Databases", "M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"],
+    security: ["Segurança", "Security", "M12 2L3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6"],
+    frontend: ["Frontend & UI", "Frontend & UI", "M3 4h18v16H3zM3 9h18M9 9v11"],
+    devops: ["DevOps & CI/CD", "DevOps & CI/CD", "M6 8v8m0-8a3 3 0 1 1 0-6 3 3 0 1 1 0 6M6 22a3 3 0 1 1 0-6 3 3 0 1 1 0 6M18 8a3 3 0 1 1 0-6 3 3 0 1 1 0 6v1q0 5-6 5t-6 3"],
+    libraries: ["Bibliotecas e testes", "Libraries & tests", "M3 4v16M8 4v16M13 4v16M17 5l4 14"],
+    architecture: ["Arquitetura", "Architecture", "M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6zM12 8v4M5 16v-4h14v4"],
+    ai: ["IA", "AI", "M10 3q1 9 9 10-8 1-9 9-1-8-9-9 8-1 9-10zM19 2v6m-3-3h6"],
+    devices: ["Embedded & IoT", "Embedded & IoT", "M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 19v3m6-3v3"]
+  };
+  function compact() {
+    document.querySelectorAll("#bento .bento-card").forEach(function (card) {
+      var heading = card.querySelector("h4");
+      if (!heading || !card.querySelector(".chips")) return;
+      var toggle = heading.querySelector(".skill-toggle");
+      if (!phone.matches) {
+        if (toggle) heading.replaceChildren(toggle.dataset.title, toggle.querySelector("small"));
+        card.classList.remove("folded");
+        if (card.hasAttribute("data-restore-light")) {
+          card.classList.add("is-light");
+          card.removeAttribute("data-restore-light");
+        }
+        return;
+      }
+      if (toggle) return;
+      if (card.classList.contains("is-light")) {
+        card.setAttribute("data-restore-light", "");
+        card.classList.remove("is-light");
+      }
+      toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "skill-toggle";
+      var category = categories[card.dataset.key];
+      var title = heading.firstChild.textContent;
+      var count = heading.querySelector("small");
+      if (!category || !count) return;
+      toggle.dataset.title = title;
+      toggle.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="' + category[2] + '"/></svg>';
+      var name = document.createElement("span");
+      name.textContent = title;
+      name.dataset.short = category[english ? 1 : 0];
+      toggle.append(name, count);
+      heading.replaceChildren(toggle);
+      card.classList.add("folded");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.onclick = function () {
+        toggle.dataset.manual = String(!card.classList.toggle("folded"));
+        toggle.setAttribute("aria-expanded", toggle.dataset.manual);
+      };
+    });
+    syncSearch();
+    activity();
+    projects();
+  }
+  if (featured) new MutationObserver(projects).observe(featured, {childList:true});
+  phone.addEventListener("change", compact);
+  compact();
 })();

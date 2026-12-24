@@ -1,0 +1,1 @@
+Copie a pasta usando o id da carta. 01.jpg — certificado, 02.jpg — atividade, 03.jpg — projeto. Cadastre cada foto em photos com legenda e traduza em photoCaptions. certificado.pdf — opcional, use link para Ver credencial. Oculte dados sensíveis antes de publicar.

@@ -1,0 +1,1 @@
+Fotos do certificado de conclusão do SESI 221. Cadastre as imagens públicas em photos no arquivo src/app/data/certificates.js.

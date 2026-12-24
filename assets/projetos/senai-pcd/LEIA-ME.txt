@@ -1,0 +1,6 @@
+SENAI PCD
+
+Capturas sugeridas: visão geral e exemplo do resultado descrito em “Site sobre inclusão profissional.”.
+Capa: cover.webp (preferência 1440 × 900).
+Galeria complementar: 01.webp, 02.webp etc.
+Confira se os dados são fictícios. Atualize cover, gallery e galleryLabels em src/app/data/index.js e traduza as legendas em i18n-en.js antes de gerar o site.

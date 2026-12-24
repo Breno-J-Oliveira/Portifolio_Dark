@@ -1,0 +1,5 @@
+Informática Avançada
+01.jpg — Certificado (foto 1 do modal)
+02.jpg — Atividade do curso (foto 2 do modal)
+certificado.pdf — documento opcional para o botão Ver credencial.
+Remova dados sensíveis antes de publicar. Cadastre somente os arquivos existentes em photos (src e caption) e link em src/app/data/certificates.js e traduza photoCaptions em i18n-en.js. Use caminhos relativos à raiz do site.

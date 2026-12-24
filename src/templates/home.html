@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--@head-->
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="src/app/styles/main.css?v=mono2">
+  <link rel="stylesheet" href="src/app/styles/projects.css?v=mono2">
+  <link rel="stylesheet" href="src/app/styles/certificates.css?v=tiers3">
+  <link rel="stylesheet" href="src/app/styles/shell.css">
+  <link rel="stylesheet" href="src/app/styles/features.css?v=mono2">
+  <link rel="stylesheet" href="src/app/styles/responsive.css?v=mono2">
+  <script src="src/app/data/index.js?v=purple2" defer></script>
+  <script src="src/app/data/site.js?v=direct1" defer></script>
+  <script src="src/app/data/projects-extra.js?v=purple1" defer></script>
+  <script src="src/app/data/certificates.js?v=tiers3" defer></script>
+  <script src="src/app/data/recommendations.js?v=recs1" defer></script>
+  <script src="src/app/data/github-data.js" defer></script>
+  <!--@i18n-->
+  <script src="src/shared/lib/render.js?v=bento2" defer></script>
+  <script src="src/features/projects/playground.js" defer></script>
+  <script src="src/features/projects/preview.js?v=purple1" defer></script>
+  <script src="src/features/projects/projects.js?v=mono2" defer></script>
+  <script src="src/features/certificates/certificates.js?v=tiers3" defer></script>
+  <script src="src/features/contact/form.js?v=direct1" defer></script>
+  <script src="src/features/github/github.js" defer></script>
+  <script src="src/shared/lib/track.js" defer></script>
+  <script src="src/shared/lib/motion.js?v=mono2" defer></script>
+  <noscript><style>.preloader{display:none}[data-reveal]{opacity:1!important;transform:none!important;clip-path:none!important}.line>span,.hero-name .ch,.card-slot{transform:none!important;opacity:1!important}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="pl-top"><span>Breno J. Oliveira</span><span>Portfólio · 2026</span></div>
+    <div class="pl-center">
+      <div class="pl-word"><span id="pl-word">Design</span></div>
+      <div class="pl-sub">Santo André, SP · Desenvolvedor Full Stack</div>
+    </div>
+    <div class="pl-bottom">
+      <div class="pl-count"><span id="preloader-pct">0</span><small>%</small></div>
+      <div class="pl-bar"><i id="preloader-bar"></i></div>
+    </div>
+  </div>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+
+  <!--@shell:start-->
+  <header class="site-header" id="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#inicio" aria-label="breno., início">breno<span>.</span></a>
+      <nav class="site-nav" id="nav" aria-label="Navegação principal">
+        <i class="pill" aria-hidden="true"></i>
+        <a href="#sobre" data-section="sobre">Sobre</a>
+        <a href="#trajetoria" data-section="trajetoria">Trajetória</a>
+        <a href="#projetos" data-section="projetos">Projetos</a>
+        <a href="#certificados" data-section="certificados">Certificados</a>
+        <a href="#contato" data-section="contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a class="hbtn hbtn--ghost" href="#curriculo" data-cv aria-label="Baixar currículo" title="Baixar currículo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg><span>Currículo</span></a>
+        <a class="hbtn hbtn--solid" href="#contato"><span>Falar comigo</span></a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu"><i></i><i></i></button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="progress" aria-hidden="true"></div>
+  </header>
+
+
+  <div class="mmenu" id="mobile-menu" aria-hidden="true" inert>
+    <nav class="mm-nav" aria-label="Menu">
+      <a href="#inicio" data-section="inicio"><small>00</small>Início</a>
+      <a href="#sobre" data-section="sobre"><small>01</small>Sobre</a>
+      <a href="#trajetoria" data-section="trajetoria"><small>02</small>Trajetória</a>
+      <a href="#projetos" data-section="projetos"><small>03</small>Projetos</a>
+      <a href="#certificados" data-section="certificados"><small>04</small>Certificados</a>
+      <a href="#recomendacoes" data-section="recomendacoes"><small>05</small>Recomendações</a>
+      <a href="#contato" data-section="contato"><small>06</small>Contato</a>
+    </nav>
+    <div class="mm-foot">
+      <a class="mm-mail" href="mailto:breno.emailsenai@gmail.com">breno.emailsenai@gmail.com</a>
+      <div class="mm-actions">
+        <a class="btn btn--solid" href="#curriculo" data-cv>Currículo</a>
+        <a class="btn" href="#contato">Falar comigo</a>
+      </div>
+      <div class="socials" id="mm-socials"></div>
+      <!--@langswitch-->
+    </div>
+  </div>
+
+  <div class="mbar" id="mbar" aria-label="Ações rápidas">
+    <a class="mbar-a" href="#curriculo" data-cv><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Currículo</a>
+    <a class="mbar-a mbar-a--solid" href="#contato">Falar comigo</a>
+  </div>
+
+<!--@shell:end-->
+
+  <nav class="dots-nav" id="dots" aria-label="Seções">
+    <a href="#inicio" data-label="Início" data-section="inicio" aria-label="Início"></a>
+    <a href="#sobre" data-label="Sobre" data-section="sobre" aria-label="Sobre"></a>
+    <a href="#trajetoria" data-label="Trajetória" data-section="trajetoria" aria-label="Trajetória"></a>
+    <a href="#projetos" data-label="Projetos" data-section="projetos" aria-label="Projetos"></a>
+    <a href="#certificados" data-label="Certificados" data-section="certificados" aria-label="Certificados"></a>
+    <a href="#recomendacoes" data-label="Recomendações" data-section="recomendacoes" aria-label="Recomendações"></a>
+    <a href="#contato" data-label="Contato" data-section="contato" aria-label="Contato"></a>
+  </nav>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio" data-spy="inicio">
+      <div class="hero-rings" aria-hidden="true">
+        <svg viewBox="0 0 800 800">
+          <circle cx="400" cy="400" r="395"/>
+          <circle cx="400" cy="400" r="320" class="dash"/>
+          <circle cx="400" cy="400" r="245"/>
+          <circle cx="400" cy="400" r="170" class="dash"/>
+          <circle class="hero-comet" cx="400" cy="400" r="245" pathLength="100"/>
+          <circle class="orbit-trail" cx="400" cy="400" r="320" pathLength="100"/>
+          <circle cx="795" cy="400" r="5" style="fill:#fff;stroke:none"/>
+          <circle cx="400" cy="80" r="3" style="fill:#fff;stroke:none"/>
+          <circle cx="155" cy="400" r="3" style="fill:#fff;stroke:none"/>
+        </svg>
+      </div>
+
+      <div class="wrap hero-top">
+        <div class="hero-clock" data-reveal="fade" data-d="90">
+          <span>Santo André, SP · Brasil</span>
+          <b id="clock">--:--</b>
+        </div>
+        <a class="avail" href="#contato"><i class="dot-live" aria-hidden="true"></i>Disponível para vagas <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="wrap hero-stage">
+        <figure class="hero-photo" data-reveal="clip" data-d="140">
+          <img src="assets/fotos/breno.webp" alt="Foto de Breno J. Oliveira" width="768" height="1376">
+          <figcaption><span>Breno J. Oliveira</span><span>Full Stack</span></figcaption>
+        </figure>
+        <span class="float-chip fc-1" aria-hidden="true">TypeScript</span>
+        <span class="float-chip fc-2" aria-hidden="true">Node.js</span>
+        <span class="float-chip fc-3" aria-hidden="true">React</span>
+        <h1 class="hero-name" aria-label="Breno J. Oliveira">
+          <span class="row row--1" aria-hidden="true" data-split>Breno J.</span>
+          <span class="row row--2" aria-hidden="true" data-split>Oliveira</span>
+        </h1>
+      </div>
+
+      <div class="wrap hero-mid">
+        <div class="hero-left">
+          <p class="typed" aria-live="off"><span class="prompt">&gt;</span><span id="typed" data-words='["Desenvolvedor Full Stack","Back-End com NestJS","Interfaces com React"]'>Desenvolvedor Full Stack</span><i class="caret" aria-hidden="true"></i></p>
+          <p class="hero-intro" data-reveal data-d="220">Desenvolvo interfaces com React e APIs com Node.js e TypeScript. No Nexly, automatizei a baixa de estoque dos produtos usados em cada atendimento.</p>
+        </div>
+        <div class="hero-cta" data-reveal data-d="310">
+          <a class="btn btn--solid" href="#projetos" data-magnetic>Ver projetos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn" href="assets/curriculo/Breno-J-Oliveira-Curriculo.pdf" data-cv download data-magnetic>Baixar currículo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg></a>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="hero-bar" data-reveal="fade" data-d="440">
+          <nav class="socials" id="hero-socials" aria-label="Perfis profissionais"></nav>
+          <div class="scroll-cue"><i aria-hidden="true"></i>role para explorar</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MARQUEE ===================== -->
+    <section class="marquee" aria-label="Tecnologias" id="marquee"></section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="section" id="sobre" data-spy="sobre">
+      <div class="wrap">
+        <div class="section-rule" aria-hidden="true">01</div>
+        <div class="profile-story">
+          <div class="section-head">
+            <h2 data-reveal="line"><span class="line"><span>Sobre <em>mim</em></span></span></h2>
+            <p class="profile-intro" data-reveal data-d="100">Sou de Santo André e me formei em Desenvolvimento de Sistemas no SENAI A. Jacob Lafer.</p>
+          </div>
+          <div class="profile-copy">
+            <p data-reveal data-d="100">Hoje sou gerente de operações na Axtron.IO, onde coordeno uma equipe de produção de materiais digitais. Organizo as entregas, acompanho o trabalho de cada pessoa e ajudo quem está chegando a ganhar autonomia.</p>
+            <p data-reveal data-d="200">Gosto de entender o caminho que uma informação percorre da tela até o banco de dados. É por isso que quero seguir carreira em back-end. Também gosto de criar interfaces e de trocar ideias com quem vai usar o que desenvolvo.</p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="stats" id="stats"><!--@ssr:stats--></div>
+        </div>
+
+        <section id="ferramentas" aria-labelledby="tech-title">
+          <div class="tech-sky" aria-hidden="true">
+            <svg viewBox="0 0 1200 240" preserveAspectRatio="none" fill="none" stroke="currentColor">
+              <defs>
+                <path id="tech-wave" d="M-100 150 C220 -160 400 355 690 108 S1030 262 1310 28"/>
+                <g id="tech-ribbon">
+                  <use href="#tech-wave"/><use href="#tech-wave" y="7"/>
+                  <use href="#tech-wave" y="14"/><use href="#tech-wave" y="21"/>
+                </g>
+              </defs>
+              <g class="tech-lines">
+                <use href="#tech-ribbon"/><use href="#tech-ribbon" y="28"/>
+                <use href="#tech-ribbon" y="56"/><use href="#tech-ribbon" y="84"/>
+              </g>
+              <use class="tech-signal" href="#tech-wave" y="21"/>
+              <use class="tech-signal" href="#tech-wave" y="77"/>
+            </svg>
+          </div>
+          <!--@ssr:bento-->
+        </section>
+      </div>
+    </section>
+
+    <!-- ===================== TRAJETÓRIA ===================== -->
+    <section class="section" id="trajetoria" data-spy="trajetoria">
+      <div class="wrap">
+        <div class="section-rule" aria-hidden="true">02</div>
+        <div class="section-head">
+          <h2 data-reveal="line"><span class="line"><span>Trajetória</span></span></h2>
+          <p data-reveal data-d="200">Experiência e formação</p>
+        </div>
+        <ol class="tl" id="timeline"><!--@ssr:timeline--></ol>
+      </div>
+    </section>
+
+    <!-- ===================== PROJETOS ===================== -->
+    <section class="section" id="projetos" data-spy="projetos">
+      <div class="wrap">
+        <div class="section-rule" aria-hidden="true">03</div>
+        <div class="section-head">
+          <h2 data-reveal="line"><span class="line"><span>Projetos</span></span></h2>
+          <p data-reveal data-d="200">Os destaques primeiro. O resto está na busca: procure por tecnologia, assunto ou nome.</p>
+        </div>
+        <div id="projects-app"><!--@ssr:projects--></div>
+        <div class="gh" id="gh-app"><!--@ssr:github--></div>
+        <div class="proj-more" data-reveal>
+          <a class="btn" id="more-github" href="https://github.com/Breno-J-Oliveira" target="_blank" rel="noopener" data-magnetic>Ver todos no GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICADOS ===================== -->
+    <section class="section" id="certificados" data-spy="certificados">
+      <div class="wrap">
+        <div class="section-rule" aria-hidden="true">04</div>
+        <div class="section-head">
+          <h2 data-reveal="line"><span class="line"><span>Certificados</span></span></h2>
+          <p data-reveal data-d="200">Uma coleção de cartas: quanto mais rara, mais importante na minha formação.</p>
+        </div>
+        <div class="cert-intro" data-reveal>
+          <div class="legend" aria-label="Raridades">
+            <span data-rarity="legendary"><i></i>Lendário</span>
+            <span data-rarity="epic"><i></i>Épico</span>
+            <span data-rarity="uncommon"><i></i>Incomum</span>
+          </div>
+          <p class="cert-hint">Clique em uma carta para ver fotos e o que aprendi.</p>
+        </div>
+        <div id="certs"><!--@ssr:certs--></div>
+      </div>
+    </section>
+
+    <!-- ===================== RECOMENDAÇÕES ===================== -->
+    <section class="section" id="recomendacoes" data-spy="recomendacoes">
+      <div class="wrap">
+        <div class="section-rule" aria-hidden="true">05</div>
+        <div class="section-head">
+          <h2 data-reveal="line"><span class="line"><span>Quem</span></span><span class="line"><span><em>recomenda</em></span></span></h2>
+          <p data-reveal data-d="200">O que professores e colegas disseram sobre meu trabalho, direto do LinkedIn.</p>
+        </div>
+        <div class="recs" id="recs" data-reveal><!--@ssr:recs--></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section class="section contact" id="contato" data-spy="contato">
+      <div class="wrap">
+        <div class="section-rule" aria-hidden="true">06</div>
+        <div class="contact-grid">
+          <div class="mail-box" data-reveal>
+            <p class="contact-status"><i class="dot-live" aria-hidden="true"></i>Disponível para vagas</p>
+            <h2 class="contact-big">Vamos <span class="out">conversar?</span></h2>
+            <p class="contact-lead">Busco uma oportunidade em desenvolvimento back-end ou full stack. Se você está recrutando, quero conhecer a vaga e a equipe.</p>
+            <p class="contact-place">Santo André, SP · Brasil</p>
+            <a class="mail-link" id="mail" href="mailto:breno.emailsenai@gmail.com">breno.emailsenai@gmail.com</a>
+            <div class="mail-actions">
+              <button class="btn btn--solid" id="copy-mail" type="button">Copiar e-mail</button>
+              <a class="btn" href="https://www.linkedin.com/in/brenojoliveira/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+            <a class="contact-cv" data-cv href="assets/curriculo/Breno-J-Oliveira-Curriculo.pdf" download>Baixar currículo <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="cform" id="formulario" data-reveal data-d="100">
+            <div class="cform-intro"><h3>Escreva sua mensagem</h3></div>
+            <form class="cform-form" id="contact-form" method="post" novalidate>
+              <div class="f-row">
+                <label class="f"><span>Nome</span><input name="name" type="text" autocomplete="name" required minlength="2" placeholder="Seu nome"><em class="f-err" aria-live="polite"></em></label>
+                <label class="f"><span>E-mail</span><input name="email" type="email" autocomplete="email" required placeholder="voce@empresa.com"><em class="f-err" aria-live="polite"></em></label>
+              </div>
+              <fieldset class="f-topics"><legend>Assunto</legend>
+                <label><input type="radio" name="topic" value="Vaga" checked><span>Vaga</span></label>
+                <label><input type="radio" name="topic" value="Projeto"><span>Projeto</span></label>
+                <label><input type="radio" name="topic" value="Outro"><span>Outro</span></label>
+              </fieldset>
+              <label class="f"><span>Mensagem</span><textarea name="message" rows="4" required minlength="10" maxlength="1500" placeholder="Olá, Breno! Gostaria de conversar sobre…"></textarea><em class="f-err" aria-live="polite"></em><small class="f-count"><b>0</b>/1500</small></label>
+              <input class="f-hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="f-foot">
+                <button class="btn btn--solid" type="submit" id="f-send"><span class="lbl">Enviar mensagem</span><i class="spin" aria-hidden="true"></i></button>
+                <p class="f-note">O FormSubmit encaminha sua mensagem e seus dados de contato para o meu e-mail.</p>
+              </div>
+              <div class="f-done" id="f-done" role="status" aria-live="polite" hidden>
+                <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 14-16"/></svg>
+                <h4>Mensagem enviada!</h4><p>Obrigado pelo contato. Respondo em breve.</p>
+                <button type="button" class="act" id="f-again">Enviar outra</button>
+              </div>
+              <div class="f-fail" id="f-fail" role="alert" hidden>Não consegui enviar agora. Tente de novo ou escreva direto para <a id="f-fail-mail" href="#">o meu e-mail</a>.</div>
+            </form>
+          </div>
+          <div class="cv-card" id="curriculo" data-reveal>
+            <div class="cv-paper" aria-hidden="true">
+              <i class="sheet s3"></i><i class="sheet s2"></i>
+              <div class="sheet s1">
+                <strong>Breno J.<br>Oliveira</strong>
+                <span class="paper-mark">b.</span>
+                <span class="paper-role">FULL STACK / BACK-END</span>
+                <span class="ln w40"></span><span class="ln"></span><span class="ln w80"></span>
+                <span class="ln w40"></span><span class="ln"></span><span class="ln w60"></span>
+                <span class="ln w40"></span><span class="ln"></span><span class="ln w80"></span>
+              </div>
+            </div>
+            <div class="cv-info">
+              <p class="tag">Currículo</p>
+              <h3>Tudo em uma página.</h3>
+              <p class="cv-text">Formação, experiência, projetos e tecnologias em PDF, para você guardar ou encaminhar.</p>
+              <p class="cv-meta"><span>PDF</span><span id="cv-status">PDF disponível</span></p>
+              <div class="cv-actions">
+                <a class="btn btn--solid" id="cv-download" href="assets/curriculo/Breno-J-Oliveira-Curriculo.pdf" download>Baixar PDF
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg></a>
+                <a class="btn" id="cv-view" href="#curriculo" target="_blank" rel="noopener" hidden>Ver online</a>
+              </div>
+            </div>
+          </div>
+          <div class="social-rows" id="social-rows" data-reveal></div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer portfolio-end">
+    <div class="wrap">
+      <div class="end-main">
+        <div class="end-signature">
+          <strong>Breno J. Oliveira</strong>
+          <p>Desenvolvedor Full Stack</p>
+          <p class="end-place">Santo André, SP · Brasil</p>
+        </div>
+        <div class="end-social">
+          <h2><!--@social-label--></h2>
+          <a class="end-email" href="mailto:<!--@end-mail-->"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg><!--@end-mail--></a>
+          <!--@end-social-->
+        </div>
+        <a class="end-download btn btn--solid" href="#curriculo" data-cv>Baixar currículo <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
+        <nav class="end-nav" aria-label="<!--@footer-label-->">
+          <h2>Seções</h2>
+          <a href="#sobre">Sobre</a>
+          <a href="#trajetoria">Trajetória</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#certificados">Certificados</a>
+          <a href="#recomendacoes">Recomendações</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+      <div class="end-base">
+        <small>© <!--@year--> Breno J. Oliveira</small>
+        <!--@langswitch-->
+        <a href="#inicio" id="to-top">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="project-preview" aria-labelledby="preview-title"></dialog>
+  <dialog class="cert-modal" id="cert-modal" aria-labelledby="cm-title"></dialog>
+  <dialog class="play-modal" id="play-modal" aria-labelledby="pg-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <!--@scripts-->
+</body>
+</html>

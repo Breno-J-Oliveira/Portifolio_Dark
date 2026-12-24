@@ -1,0 +1,1 @@
+Cada carta tem sua própria pasta com instruções. Para novas cartas, consulte _MODELO. Sem fotos cadastradas, o modal mostra a carta 3D.

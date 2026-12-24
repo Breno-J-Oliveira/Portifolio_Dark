@@ -1,7 +1,7 @@
-Técnico em Desenvolvimento de Sistemas
-01.jpg — Sala de aula e laboratório (foto 1 do modal)
-02.jpg — Projeto integrador em equipe (foto 2 do modal)
-03.jpg — Apresentação do TCC · Nexly (foto 3 do modal)
-04.jpg — Diploma (foto 4 do modal)
-certificado.pdf — documento opcional para o botão Ver credencial.
-Remova dados sensíveis antes de publicar. Cadastre somente os arquivos existentes em photos (src e caption) e link em src/app/data/certificates.js e traduza photoCaptions em i18n-en.js. Use caminhos relativos à raiz do site.
+Fotos do SENAI
+Copie suas fotos da turma para esta pasta, de preferência em WebP ou JPG.
+Em src/app/data/certificates.js, adicione cada foto ao campo photos do certificado senai.
+Exemplo de item
+{"src":"assets/certificados/senai/turma-01.webp","caption":"Projeto da turma · SENAI"}
+Para a versão em inglês, adicione a legenda correspondente em photoCaptions de senai
+em src/app/data/i18n-en.js. As capturas de projetos já cadastradas são substituíveis.

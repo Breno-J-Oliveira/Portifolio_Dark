@@ -29,8 +29,11 @@
     "statusLabel": "Concluído",
     "start": "2025-01-01",
     "end": "2026-12-31",
-    "summary": "Durante dois anos, desenvolvi aplicações em equipe, da modelagem de dados à interface. No Nexly, meu TCC aprovado, implementei a baixa automática de insumos ao concluir um atendimento.",
+    "summary": "No técnico do SENAI, comecei pela lógica de programação e avancei para a criação de sistemas completos. Estudei estruturas de dados, Python, desenvolvimento web e bancos de dados, aplicando os conceitos em exercícios e projetos em equipe. Aprendi a dividir tarefas, integrar as partes do sistema e revisar o trabalho com colegas. No Nexly, meu TCC aprovado, trabalhei na integração entre agenda, estoque e vendas, incluindo a baixa de insumos ao concluir um atendimento.",
     "learned": [
+      "Lógica de programação",
+      "Python",
+      "Estruturas de dados",
       "HTML",
       "CSS",
       "JavaScript",
@@ -43,7 +46,32 @@
       "Trabalho em equipe",
       "Next.js e NestJS"
     ],
-    "photos": [],
+    "photos": [
+    {
+        "src": "assets/projetos/nexly/dashboard-demo.webp",
+        "caption": "Nexly · painel do TCC"
+    },
+    {
+        "src": "assets/projetos/nexly/agenda-demo.webp",
+        "caption": "Nexly · agenda"
+    },
+    {
+        "src": "assets/projetos/nexly/estoque-demo.webp",
+        "caption": "Nexly · estoque"
+    },
+    {
+        "src": "assets/projetos/nexly/pdv-demo.webp",
+        "caption": "Nexly · ponto de venda"
+    },
+    {
+        "src": "assets/projetos/arqon/catalogo.webp",
+        "caption": "ARQON · catálogo"
+    },
+    {
+        "src": "assets/projetos/arqon/produto.webp",
+        "caption": "ARQON · produto"
+    }
+],
     "link": "",
     "projects": [
       "nexly",

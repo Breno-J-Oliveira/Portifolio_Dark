@@ -326,7 +326,7 @@
       '<button class="modal-close" type="button" aria-label="Fechar">' + X_ICON + "</button>" +
       '<div class="car" tabindex="0" role="group" aria-roledescription="carrossel" aria-label="Fotos de ' + esc(c.title) + '">' +
       '<div class="car-bars"></div><div class="car-track"></div>' +
-      '<div class="pane-tabs" role="tablist"><button type="button" role="tab" data-pane="photos" aria-selected="true">Fotos</button><button type="button" role="tab" data-pane="card" aria-selected="false">Carta 3D</button></div>' +
+      '<div class="pane-tabs" role="tablist"><button type="button" role="tab" data-pane="photos" aria-selected="true">Fotos</button></div>' +
       '<div class="c3d-stage" aria-hidden="true"></div>' +
       '<div class="car-cap"><b></b><span></span></div>' +
       '<div class="car-nav"><button type="button" data-prev aria-label="Foto anterior">' + PREV + '</button><button type="button" data-next aria-label="Próxima foto">' + icons.ARROW + "</button></div></div>" +
@@ -416,25 +416,19 @@
     if (c.photos?.length) carousel = Carousel(car, c.photos, c.title);
     else {
       carousel = null;
-      car.querySelector('[data-pane="photos"]')?.remove();
+      car.classList.add("no-photos");
+      car.querySelector(".pane-tabs")?.remove();
       car.querySelector(".car-nav")?.remove();
+      car.querySelector(".car-cap")?.remove();
+      car.querySelector(".c3d-stage")?.remove();
+      car.querySelector(".car-track").innerHTML = '<p class="gallery-empty">Ainda não há fotos cadastradas para este certificado.</p>';
       car.setAttribute("aria-label", c.title);
-      setPane("card");
     }
 
     var cv = modal.querySelector(".modal-fx canvas");
     if (cv) { modalSpark = Sparks(cv, SPARK_RGB[c.rarity] || "255,255,255", parseInt(cv.dataset.n, 10)); }
 
-    // FLIP: a carta cresce até virar o painel
-    var from = opener ? opener.getBoundingClientRect() : null;
-    var to = panel.getBoundingClientRect();
-    if (from && !RM) {
-      panel.style.transition = "none";
-      panel.style.transform = "translate(" + (from.left - to.left) + "px," + (from.top - to.top) + "px) scale(" + (from.width / to.width) + "," + (from.height / to.height) + ")";
-      panel.style.opacity = "0";
-      void panel.offsetWidth;
-      opener.style.visibility = "hidden";
-    }
+    // O cartão permanece no lugar enquanto o diálogo aparece.
     requestAnimationFrame(function () {
       modal.classList.add("is-open");
       panel.style.transition = "";
@@ -444,7 +438,7 @@
         if (carousel) carousel.play();
         if (modalSpark) modalSpark.start();
         busy = false;
-      }, RM ? 0 : 750);
+      }, RM ? 0 : 180);
       modal.querySelector(".modal-close").focus({ preventScroll: true });
     });
   }
@@ -456,14 +450,7 @@
     modal.classList.remove("is-open");
     modal.classList.add("is-closing");
     if (modalSpark) modalSpark.stop();
-    var to = opener ? opener.getBoundingClientRect() : null;
-    if (to && !RM) {
-      var from = panel.getBoundingClientRect();
-      panel.style.transform = "translate(" + (to.left - from.left) + "px," + (to.top - from.top) + "px) scale(" + (to.width / from.width) + "," + (to.height / from.height) + ")";
-      panel.style.opacity = "0";
-    } else {
-      panel.style.opacity = "0";
-    }
+    panel.style.opacity = "0";
     setTimeout(function () {
       modal.close();
       modal.classList.remove("is-closing");
@@ -472,7 +459,7 @@
       if (opener) { opener.style.visibility = ""; opener.focus({ preventScroll: true }); }
       if (card3d) card3d.stop();
       carousel = null; modalSpark = null; card3d = null; busy = false;
-    }, RM ? 0 : 620);
+    }, RM ? 0 : 170);
   }
 
   root.addEventListener("click", function (e) {

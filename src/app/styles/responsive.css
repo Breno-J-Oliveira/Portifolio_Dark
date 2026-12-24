@@ -462,3 +462,27 @@
   .portfolio-end .end-social{padding-top:12px;gap:8px 14px}
   .portfolio-end .end-base{padding-block:14px}
 }
+
+/* Recomendações e filtros em telas pequenas. */
+.rec-nav,.tech-filter-toggle{display:none}
+.gallery-empty{padding:24px;color:var(--muted);font-size:15px;line-height:1.5}
+.car.no-photos .car-track{display:grid;place-items:center;height:100%}
+.cert-modal.is-closing .modal-panel{transform:none!important;opacity:0;transition:opacity .15s}
+.cert-modal.is-closing::backdrop{animation-duration:.15s}
+@media(max-width:700px){
+  #recs .rec-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;position:relative;align-items:stretch}
+  #recs .rec-track::-webkit-scrollbar{display:none}
+  #recs .rec{flex:0 0 100%;min-width:0;scroll-snap-align:start;margin:0}
+  #recs .rec-nav,.rec-nav{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-top:12px;font:12px var(--mono);color:var(--muted)}
+  .rec-nav button{width:44px;height:44px;border:1px solid var(--line-2);border-radius:50%;font-size:19px;color:var(--text)}
+  .rec-nav button:disabled{opacity:.4}
+  #projetos .kinds{display:flex;flex-wrap:wrap;overflow:visible;gap:6px;padding:0}
+  #projetos .kinds button{min-height:40px;padding:8px 12px;font-size:13px}
+  #projetos .techbar:not(.expanded){display:none}
+  #projetos .tech-filter-toggle{display:block;text-align:left;min-height:44px;border:1px solid var(--line-2);border-radius:12px;padding:8px 12px;font-size:14px}
+  #projetos .techs{display:flex;flex-wrap:wrap;overflow:visible;gap:6px}
+  #projetos .techs button{min-height:40px}
+}
+@media(max-width:700px) and (prefers-reduced-motion:no-preference){
+  #recs .rec-track{scroll-behavior:smooth}
+}

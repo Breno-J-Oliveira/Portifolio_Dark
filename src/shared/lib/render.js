@@ -60,11 +60,32 @@
   /* ---------- estatísticas ---------- */
   var stats = $("#stats");
   if (stats && D.stats) {
-    stats.innerHTML = D.stats.map(function (s, i) {
-      var animate = s.value < 100;
+    stats.innerHTML = window.PORTFOLIO_METRICS(D, window.PORTFOLIO_GITHUB, document.documentElement.lang.startsWith("en")).map(function (s, i) {
+      var animate = typeof s.value === "number" && s.value < 100;
       return '<div class="stat" data-reveal style="--d:' + i * 120 + '"><b data-count="' + (animate ? s.value : "") + '">' +
-        esc(s.value) + esc(s.suffix || "") + "</b><span>" + esc(s.label) + "</span></div>";
+        (s.value == null ? "—" : esc(s.value)) + esc(s.suffix || "") + "</b><span>" + esc(s.label) + "</span></div>";
     }).join("");
+  }
+
+  // A consulta pública atualiza o total no acesso. A coleta diária serve de reserva.
+  if (stats && window.PORTFOLIO_GITHUB && typeof fetch === "function") {
+    var commitStat = stats.querySelectorAll(".stat b")[2];
+    var end = new Date(), begin = new Date(end);
+    begin.setUTCFullYear(begin.getUTCFullYear() - 1);
+    var date = function (d) { return d.toISOString().slice(0, 10); };
+    var user = window.PORTFOLIO_GITHUB.user;
+    var query = "author:" + user + " is:public author-date:" + date(begin) + ".." + date(end);
+    fetch("https://api.github.com/search/commits?per_page=1&q=" + encodeURIComponent(query), {
+      signal: AbortSignal.timeout(8000), headers: {Accept: "application/vnd.github+json"}
+    }).then(function (r) {
+      if (!r.ok) throw new Error("GitHub " + r.status);
+      return r.json();
+    }).then(function (r) {
+      if (!commitStat || r.incomplete_results || typeof r.total_count !== "number") return;
+      commitStat.dataset.done = "1";
+      commitStat.removeAttribute("data-count");
+      commitStat.textContent = r.total_count;
+    }).catch(function () { /* Mantém o último total publicado se o GitHub estiver indisponível. */ });
   }
 
   /* ---------- catálogo de tecnologias ---------- */

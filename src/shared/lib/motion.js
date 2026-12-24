@@ -545,3 +545,54 @@
   phone.addEventListener("change", compact);
   compact();
 })();
+
+/* Carrossel de recomendações e filtros compactos no celular. */
+(function () {
+  "use strict";
+  var phone = matchMedia("(max-width:700px)");
+  var track = document.querySelector("#recs .rec-track");
+  var en = document.documentElement.lang.startsWith("en");
+  if (track && track.children.length > 1) {
+    var nav = document.createElement("div");
+    nav.className = "rec-nav";
+    var prev = document.createElement("button"), next = document.createElement("button"), count = document.createElement("span");
+    prev.type = next.type = "button";
+    prev.textContent = "←"; next.textContent = "→";
+    prev.setAttribute("aria-label", en ? "Previous recommendation" : "Recomendação anterior");
+    next.setAttribute("aria-label", en ? "Next recommendation" : "Próxima recomendação");
+    count.setAttribute("aria-live", "polite");
+    nav.append(prev, count, next);
+    track.after(nav);
+    var index = 0;
+    function update() {
+      if (!phone.matches) return;
+      var step = track.children[1].offsetLeft - track.children[0].offsetLeft;
+      index = Math.max(0, Math.min(track.children.length - 1, Math.round(track.scrollLeft / step) || 0));
+      count.textContent = (index + 1) + " / " + track.children.length;
+      prev.disabled = index === 0;
+      next.disabled = index === track.children.length - 1;
+    }
+    function move(n) {
+      var target = track.children[index + n];
+      if (target) track.scrollTo({left: target.offsetLeft - track.children[0].offsetLeft});
+    }
+    prev.onclick = function () { move(-1); };
+    next.onclick = function () { move(1); };
+    track.addEventListener("scroll", update, {passive:true});
+    phone.addEventListener("change", update);
+    update();
+  }
+  var filters = document.querySelector("#projetos .techbar");
+  if (filters) {
+    var toggle = document.createElement("button");
+    toggle.type = "button"; toggle.className = "tech-filter-toggle";
+    filters.before(toggle);
+    function set(open) {
+      filters.classList.toggle("expanded", open);
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.textContent = open ? (en ? "Hide technologies" : "Ocultar tecnologias") : (en ? "Filter by technology" : "Filtrar por tecnologia");
+    }
+    toggle.onclick = function () { set(!filters.classList.contains("expanded")); };
+    set(false);
+  }
+})();

@@ -12,16 +12,16 @@
     data: {
       owner: {role:"Junior Full Stack Developer", location:"Santo André, SP · Brazil", tagline:"Web applications from database to interface", bio:"I’m looking for my first junior full stack or back-end role. I build APIs with Node.js, NestJS and TypeScript, and interfaces with React and Next.js.", bioLong:"I’m from Santo André and earned my technical diploma in Systems Development at SENAI A. Jacob Lafer. I enjoy figuring out what happens behind the scenes, testing ideas and learning from others. I want to pursue a career in back-end development, and I also enjoy building user interfaces."},
       skillCategories: {"languages": "Programming Languages", "frameworks": "Frameworks, Runtimes & Platforms", "database": "Databases, Caching & ORM", "security": "Security & Authentication", "frontend": "Frontend & UI", "devops": "DevOps, CI/CD & Tools", "libraries": "Libraries & Testing", "devices": "Embedded & IoT", "architecture": "Architecture & Engineering Patterns", "ai": "Artificial Intelligence"},
-      stats: [{label:"Years of experience"},{label:"Projects and exercises"},{label:"Recommendations received"}],
+      stats: [{label:"Years of experience"},{label:"Projects and exercises"},{label:"Public commits · 12 months"}],
       skills: {architecture:["MVC", "OOP", "SOLID", "Design Patterns", "Clean Code", "Monorepo", "Multi-tenancy", "Microservices", "APIs REST", "JSON", "CSV", "TDD", "Scrum", "Design Thinking"]},
       timeline: [{
   "period": "Present",
   "company": "Looking for new opportunities",
   "role": "Full Stack or Back-End Development",
-  "desc": "I’m looking for my first software development role. I want to build APIs with Node.js and NestJS, connect services to SQL databases and write tests for business rules.",
+  "desc": "I’m seeking my first software development role to put the skills I have built through technical training and projects into practice. I want to contribute to a team, learn from real challenges and deliver useful, thoughtful solutions.",
   "achievements": []
 },
-        {period:"Nov/2025 – Present",role:"Operations Manager",company:"AXTRON.IO · Remote",desc:"I lead a remote team producing digital advertising materials. I organize daily work, assign tasks and follow each delivery through to completion.",achievements:["I assign tasks and track deadlines and deliveries.","I train new team members and help resolve production issues."],stack:["Team management","Communication","Organization"]},
+        {period:"Nov/2025 – Present",role:"Operations Manager",company:"AXTRON.IO · Remote",desc:"At Axtron.IO, I lead a remote team producing digital advertising materials. I organize the workflow, assign tasks and follow deliveries through to completion, keeping the team aligned on priorities and deadlines.",achievements:["I align priorities and deadlines with the team, monitor progress and help resolve issues that could affect deliveries.","I guide new team members through production processes and support their transition to independent work."],stack:["Team management","Communication","Organization"]},
       ],
       education: [{
   "title": "Systems Development Technician",
@@ -367,21 +367,9 @@
     "statusLabel": "Completed",
     "title": "Systems Development Technician",
     "emblemRing": "SYSTEMS DEVELOPMENT TECHNICIAN · ",
-    "summary": "Over two years, I built applications with a team, from data modeling to the interface. For Nexly, my approved capstone, I automated inventory deductions when appointments are completed.",
-    "learned": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "PHP and MVC",
-      "MySQL",
-      "Data modeling",
-      "REST APIs",
-      "Git and GitHub",
-      "Scrum",
-      "Teamwork",
-      "Next.js and NestJS"
-    ],
-    "photoCaptions": []
+    "summary": "At SENAI, I progressed from programming logic to building complete systems. I studied data structures, Python, web development and databases through exercises and team projects. I learned to divide tasks, integrate components and review work with classmates. For Nexly, my approved capstone, I worked on connecting scheduling, inventory and sales, including deducting supplies when an appointment is completed.",
+    "learned": ["Programming logic", "Python", "Data structures", "HTML", "CSS", "JavaScript", "PHP and MVC", "MySQL", "Data modeling", "REST APIs", "Git and GitHub", "Scrum", "Teamwork", "Next.js and NestJS"],
+    "photoCaptions": ["Nexly · capstone dashboard", "Nexly · scheduling", "Nexly · inventory", "Nexly · point of sale", "ARQON · catalog", "ARQON · product"]
   },
   "info-avancada": {
     "kind": "Short course",
@@ -684,6 +672,9 @@
     },
 
     ui: {
+      "Sou de Santo André e concluí o Técnico em Desenvolvimento de Sistemas no SENAI A. Jacob Lafer.": "I’m from Santo André and completed the Systems Development technical program at SENAI A. Jacob Lafer.",
+      "Atualmente, sou gerente de operações na Axtron.IO. Coordeno uma equipe remota de produção de materiais digitais, organizo prioridades e acompanho as entregas. Essa experiência me ensinou a comunicar expectativas, colaborar e resolver problemas junto com outras pessoas.": "I currently work as Operations Manager at Axtron.IO. I lead a remote digital production team, set priorities and follow deliveries. This experience has strengthened my communication, collaboration and problem-solving skills.",
+      "Na tecnologia, gosto de transformar uma ideia em um sistema que funcione de ponta a ponta. No SENAI e nos meus projetos, pratiquei desde a modelagem de dados até a construção de interfaces e APIs. Quero seguir no desenvolvimento back-end, mantendo a visão do produto e a atenção a quem vai usá-lo.": "In technology, I enjoy turning an idea into a working system from end to end. At SENAI and in my projects, I practiced everything from data modeling to building interfaces and APIs. I want to pursue back-end development while keeping the product and its users in view.",
       "Disponível para vagas": "Open to opportunities",
       "Back-End com NestJS": "Back end with NestJS",
       "Interfaces com React": "Interfaces with React",

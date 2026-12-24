@@ -132,7 +132,7 @@ const langSwitch = (href) => EN()
   ? `<a class="lang-sw" href="${href}" hreflang="pt-BR" lang="pt-BR" data-setlang="pt">Português</a>`
   : `<a class="lang-sw" href="${href}" hreflang="en" lang="en" data-setlang="en">English</a>`;
 const langScripts = (rp) => EN()
-  ? `<script src="${rp}src/app/data/i18n-en.js?v=purple1" defer></script>\n  <script src="${rp}src/shared/lib/i18n.js" defer></script>` : "";
+  ? `<script src="${rp}src/app/data/i18n-en.js?v=rev3" defer></script>\n  <script src="${rp}src/shared/lib/i18n.js" defer></script>` : "";
 const langGlobals = (rp) => `<script>window.PORTFOLIO_BASE=${JSON.stringify(rp)};window.PORTFOLIO_LANG="${LANG.code}";window.PORTFOLIO_PROJ="${LANG.dir}"</script>`;
 
 const write = (rel, data) => {
@@ -174,11 +174,11 @@ function ssrSkills() {
     <div class="bento" id="bento">${cards}
       <article class="bento-card"><h4>${esc(D.polyglot.title)}</h4><div>${D.polyglot.languages.map(l=>`<div class="lang-row"><b>${esc(l.name)}</b><span>${esc(l.level)}</span></div>`).join("")}</div></article>
       <article class="bento-card now"><h4>${en ? "Current focus" : "Agora"}<i class="dot-live"></i></h4>
-      <ul class="now-list"><li>${en ? "Building APIs and automated tests" : "Desenvolvendo APIs e testes automatizados"}</li><li>${en ? "Improving Zenith" : "Aprimorando o Zenith"}</li></ul></article>
+      <ul class="now-list"><li>${en ? "Seeking my first development role" : "Procurando a primeira vaga em desenvolvimento"}</li><li>${en ? "Improving Zenith" : "Aprimorando o Zenith"}</li><li>${en ? "Planning Nexly’s market launch" : "Planejando a entrada do Nexly no mercado"}</li></ul></article>
     </div>`;
 }
 function ssrStats() {
-  return D.stats.map((s) => `<div class="stat is-in"><b>${esc(s.value)}${esc(s.suffix || "")}</b><span>${esc(s.label)}</span></div>`).join("");
+  return W.PORTFOLIO_METRICS(D, GH, EN()).map((s) => `<div class="stat is-in"><b>${s.value == null ? "—" : esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("");
 }
 function ssrTimeline() {
   const w = D.timeline.map((t) => `<li class="tl-item is-in"><article class="tl-card"><header><span class="tl-type">${t.type === "goal" ? "Objetivo" : "Experiência"}</span><time>${esc(t.period)}</time></header><h3>${esc(t.company)}</h3><p class="tl-role">${esc(t.role)}</p><p class="tl-desc">${esc(t.desc)}</p>${t.achievements ? `<ul>${t.achievements.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}</article></li>`);
@@ -374,13 +374,13 @@ function projectPage(p, idx) {
   <link rel="stylesheet" href="src/app/styles/shell.css">
   <link rel="stylesheet" href="src/app/styles/features.css?v=mono2">
   <link rel="stylesheet" href="src/app/styles/case.css?v=mono2">
-  <link rel="stylesheet" href="src/app/styles/responsive.css?v=phone2">
+  <link rel="stylesheet" href="src/app/styles/responsive.css?v=rev3">
   ${scripts}
   ${langScripts(rp)}
-  <script src="src/shared/lib/render.js" defer></script>
+  <script src="src/shared/lib/render.js?v=rev3" defer></script>
   <script src="src/features/projects/playground.js" defer></script>
   <script src="src/shared/lib/track.js" defer></script>
-  <script src="src/shared/lib/motion.js?v=phone2" defer></script>
+  <script src="src/shared/lib/motion.js?v=rev3" defer></script>
   ${analyticsTag()}
 </head>
 <body class="page-case">

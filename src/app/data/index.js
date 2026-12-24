@@ -26,25 +26,15 @@
       "url": "https://www.linkedin.com/in/brenojoliveira/"
     }
   ],
+  "experienceStart": "2025-11-01",
   "stats": [
-    {
-      "value": 2,
-      "suffix": "",
-      "label": "Anos de experiência"
-    },
-    {
-      "value": 26,
-      "suffix": "",
-      "label": "Projetos e estudos"
-    },
-    {
-      "value": 4,
-      "suffix": "",
-      "label": "Recomendações recebidas"
-    }
+    {"value": 0, "label": "Anos de experiência"},
+    {"value": 0, "label": "Projetos e estudos"},
+    {"value": null, "label": "Commits públicos · 12 meses"}
   ],
   "skills": {
     "languages": [
+
       "TypeScript",
       "JavaScript",
       "Python",
@@ -73,6 +63,7 @@
       "Flask"
     ],
     "database": [
+
       "PostgreSQL",
       "MySQL",
       "MariaDB",
@@ -86,6 +77,8 @@
       "phpMyAdmin"
     ],
     "security": [
+      "JWT RS256",
+
       "JWT",
       "RS256",
       "JWKS",
@@ -101,6 +94,12 @@
       "GDPR"
     ],
     "frontend": [
+      "PDF",
+      "HTML",
+      "CSS",
+      "Canvas 2D",
+      "UI",
+
       "HTML5",
       "CSS3",
       "Tailwind CSS",
@@ -153,6 +152,7 @@
       "PythonAnywhere"
     ],
     "libraries": [
+
       "Jest",
       "Vitest",
       "Supertest",
@@ -178,6 +178,9 @@
       "Raspberry Pi"
     ],
     "architecture": [
+      "API REST",
+      "Algoritmos",
+      "Estruturas de dados",
       "MVC",
       "POO",
       "SOLID",
@@ -1030,7 +1033,7 @@
       "company": "Procurando novas oportunidades",
       "role": "Desenvolvimento Full Stack ou Back-End",
       "current": true,
-      "desc": "Busco minha primeira vaga em desenvolvimento de software. Quero trabalhar com APIs em Node.js e NestJS, integrar bancos de dados e escrever testes para as regras de negócio.",
+      "desc": "Busco minha primeira oportunidade em desenvolvimento de software para colocar em prática as habilidades que venho construindo na formação técnica e nos projetos. Quero contribuir com uma equipe, aprender com desafios reais e entregar soluções úteis e bem cuidadas.",
       "achievements": [],
       "stack": []
     },
@@ -1040,10 +1043,10 @@
       "company": "AXTRON.IO · Remoto",
       "tone": 3,
       "current": true,
-      "desc": "Coordeno uma equipe remota que produz materiais digitais para publicidade. Organizo a rotina de produção, distribuo as demandas e acompanho cada entrega até a conclusão.",
+      "desc": "Na Axtron.IO, coordeno uma equipe remota responsável pela produção de materiais digitais para publicidade. Organizo o fluxo de trabalho, distribuo as demandas e acompanho as entregas, mantendo a equipe alinhada às prioridades e aos prazos.",
       "achievements": [
-        "Alinho prioridades e prazos com a equipe e ajudo a resolver dificuldades durante a produção.",
-        "Oriento novos integrantes e ensino os processos de trabalho."
+        "Alinho prioridades e prazos com a equipe, acompanho o andamento das atividades e ajudo a resolver dificuldades que possam afetar as entregas.",
+        "Oriento novos integrantes sobre os processos de produção e acompanho sua adaptação para que ganhem autonomia no trabalho."
       ],
       "stack": [
         "Gestão de equipe",
@@ -1171,3 +1174,17 @@
   ]
 };
 })();
+
+// Indicadores derivados do cadastro e da última coleta pública do GitHub.
+window.PORTFOLIO_METRICS = function (data, github, english, today) {
+  var now = today || new Date(), start = new Date(data.experienceStart + "T00:00:00Z");
+  var years = now.getUTCFullYear() - start.getUTCFullYear();
+  if (now.getUTCMonth() < start.getUTCMonth() || (now.getUTCMonth() === start.getUTCMonth() && now.getUTCDate() < start.getUTCDate())) years--;
+  var ids = new Set(data.projects.filter(function (p) { return !p.example; }).map(function (p) { return p.id; }));
+  var commits = github && github.totals && github.totals.commits;
+  return [
+    {value: Math.max(0, years), label: english ? "Years of experience" : "Anos de experiência"},
+    {value: ids.size, label: english ? "Projects and exercises" : "Projetos e estudos"},
+    {value: typeof commits === "number" ? commits : null, label: english ? "Public commits · 12 months" : "Commits públicos · 12 meses"}
+  ];
+};

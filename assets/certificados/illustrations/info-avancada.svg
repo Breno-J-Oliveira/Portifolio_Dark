@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" role="img" aria-labelledby="title">
+  <title id="title">All Net</title>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#39200e"/><stop offset="1" stop-color="#171105"/></radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#ffe29a" stroke-opacity=".12"/></pattern>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9b43"/><stop offset=".55" stop-color="#f66a24"/><stop offset="1" stop-color="#ec4219"/></linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ff8e36"/><stop offset="1" stop-color="#ef4c1b"/></linearGradient>
+    <clipPath id="mark"><path fill-rule="evenodd" d="M224 84C301 84 363 146 363 224V362C338 360 315 350 298 336C276 353 250 363 222 363C145 363 83 300 83 223C83 146 146 84 224 84ZM224 175C197 175 175 197 175 224C175 251 197 272 224 272C234 272 243 269 251 264C257 269 264 272 272 273V223C272 197 251 175 224 175Z" clip-rule="evenodd"/></clipPath>
+  </defs>
+  <rect width="440" height="260" fill="url(#bg)"/>
+  <rect width="440" height="260" fill="url(#grid)"/>
+  <g fill="none" stroke="#ffe29a" stroke-opacity=".2"><circle cx="220" cy="130" r="112"/><circle cx="220" cy="130" r="94"/><path d="M12 130h65m286 0h65M220 4v15m0 222v15"/></g>
+  <g transform="translate(90 0) scale(.58)">
+    <g clip-path="url(#mark)">
+      <path fill="url(#base)" d="M70 75h305v300H70z"/>
+      <path fill="#ef4c1b" d="M85 222C90 160 130 127 181 130C236 133 272 169 273 226C269 194 246 175 224 175C177 170 135 195 120 244C108 281 126 317 155 338C107 311 84 270 85 222Z"/>
+      <path fill="url(#ribbon)" d="M193 85C260 106 313 149 314 221V304C314 331 332 352 363 362V217C361 142 300 84 224 84Z"/>
+      <path fill="#fa8031" d="M193 85C247 112 272 153 272 222V270C272 314 304 351 345 360C319 344 314 321 314 300V221C313 149 260 106 193 85Z"/>
+      <path fill="#ff8b3b" d="M121 243C133 201 174 175 224 175C194 182 175 200 175 224C175 251 197 272 224 272C235 272 244 268 251 264L272 273C275 301 285 321 299 337C270 351 239 354 211 346C154 333 121 296 121 243Z"/>
+    </g>
+  </g>
+</svg>

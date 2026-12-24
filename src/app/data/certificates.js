@@ -136,9 +136,17 @@
     "year": "2024",
     "status": "done",
     "statusLabel": "Concluído",
-    "summary": "Estudei criação de jogos na Gamers de Negócios. Uma das questões que me interessam nessa área é como as regras do jogo dão sentido às ações do jogador.",
+    "summary": "No curso de Criação de Jogos da Gamers de Negócios, estudei lógica de programação aplicada à construção de jogos. Trabalhei o raciocínio para transformar regras e ações do jogador em sequências de instruções, organizando condições, repetições e estados do jogo. Essa base me ajudou a pensar em interações, desafios e respostas do jogo de forma estruturada, além de identificar erros e ajustar o comportamento durante os testes.",
     "learned": [
-      "Criação de jogos"
+      "Lógica de programação",
+      "Algoritmos e sequências",
+      "Variáveis e estados do jogo",
+      "Condições e tomada de decisão",
+      "Laços de repetição",
+      "Funções e organização de código",
+      "Eventos e interação com o jogador",
+      "Regras e mecânicas de jogo",
+      "Testes e depuração"
     ],
     "photos": [],
     "link": "",

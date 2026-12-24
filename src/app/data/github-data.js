@@ -1,11 +1,11 @@
 window.PORTFOLIO_GITHUB = {
  "user": "Breno-J-Oliveira",
- "generatedAt": "2026-12-23T06:54:56.433Z",
+ "generatedAt": "2026-12-24T03:05:01.224Z",
  "totals": {
   "repos": 79,
   "stars": 25,
-  "contributions": 923,
-  "commits": 712,
+  "contributions": 925,
+  "commits": 714,
   "prs": 8,
   "issues": 0
  },
@@ -1480,17 +1480,29 @@ window.PORTFOLIO_GITHUB = {
   },
   {
    "date": "2026-12-23",
+   "count": 2
+  },
+  {
+   "date": "2026-12-24",
    "count": 0
   }
  ],
  "repos": [
+  {
+   "name": "Portifolio_Dark",
+   "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
+   "desc": "",
+   "lang": "JavaScript",
+   "stars": 0,
+   "pushed": "2026-12-24T00:16:28Z"
+  },
   {
    "name": "Breno-J-Oliveira",
    "url": "https://github.com/Breno-J-Oliveira/Breno-J-Oliveira",
    "desc": "",
    "lang": "JavaScript",
    "stars": 1,
-   "pushed": "2026-12-23T03:57:21Z"
+   "pushed": "2026-12-23T18:22:46Z"
   },
   {
    "name": "Zenith",
@@ -1523,49 +1535,41 @@ window.PORTFOLIO_GITHUB = {
    "lang": "TypeScript",
    "stars": 1,
    "pushed": "2026-12-09T01:58:05Z"
-  },
-  {
-   "name": "Nexly",
-   "url": "https://github.com/Breno-J-Oliveira/Nexly",
-   "desc": "",
-   "lang": "TypeScript",
-   "stars": 1,
-   "pushed": "2026-12-04T08:11:38Z"
   }
  ],
  "languageRepos": 6,
  "languages": [
   [
    "TypeScript",
-   3896150
-  ],
-  [
-   "JavaScript",
-   850932
-  ],
-  [
-   "PHP",
-   505939
-  ],
-  [
-   "CSS",
-   500889
-  ],
-  [
-   "HTML",
-   324732
+   3925500
   ],
   [
    "Python",
-   271292
+   708331
+  ],
+  [
+   "HTML",
+   527902
+  ],
+  [
+   "JavaScript",
+   346566
+  ],
+  [
+   "CSS",
+   86596
   ],
   [
    "Shell",
-   25294
+   26650
   ],
   [
    "PLpgSQL",
    24013
+  ],
+  [
+   "PowerShell",
+   19755
   ],
   [
    "Dockerfile",
@@ -1574,10 +1578,6 @@ window.PORTFOLIO_GITHUB = {
   [
    "MDX",
    11596
-  ],
-  [
-   "PowerShell",
-   10322
   ],
   [
    "Batchfile",

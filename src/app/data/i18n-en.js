@@ -396,9 +396,17 @@
     "statusLabel": "Completed",
     "title": "Game Development",
     "emblemRing": "GAME DEVELOPMENT · ",
-    "summary": "I studied game development at Gamers de Negócios. I am interested in how game rules give meaning to player actions.",
+    "summary": "In the Game Development course at Gamers de Negócios, I studied programming logic through game creation. I practiced translating rules and player actions into sequences of instructions, organizing conditions, loops and game states. This foundation helped me structure interactions, challenges and game responses, identify errors and adjust behavior during testing.",
     "learned": [
-      "Game Development"
+      "Programming logic",
+      "Algorithms and sequences",
+      "Variables and game states",
+      "Conditions and decision-making",
+      "Loops",
+      "Functions and code organization",
+      "Events and player interaction",
+      "Game rules and mechanics",
+      "Testing and debugging"
     ],
     "photoCaptions": []
   },

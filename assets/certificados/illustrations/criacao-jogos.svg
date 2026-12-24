@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" role="img" aria-labelledby="title">
+  <title id="title">Criação de Jogos</title>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#392353"/><stop offset="1" stop-color="#160e27"/></radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#d6b7ff" stroke-opacity=".13"/></pattern>
+    <linearGradient id="shell" x2="0" y2="1"><stop stop-color="#be9af1"/><stop offset=".5" stop-color="#8060b6"/><stop offset="1" stop-color="#51367f"/></linearGradient>
+    <linearGradient id="face" x2="0" y2="1"><stop stop-color="#f0dcff"/><stop offset="1" stop-color="#a97ce0"/></linearGradient>
+  </defs>
+  <rect width="440" height="260" fill="url(#bg)"/>
+  <rect width="440" height="260" fill="url(#grid)"/>
+  <g fill="none" stroke="#d6b7ff" stroke-opacity=".22"><circle cx="220" cy="130" r="112"/><circle cx="220" cy="130" r="94"/><path d="M12 130h65m286 0h65M220 4v15m0 222v15"/></g>
+  <g fill="none" stroke="#c7a2f5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".65">
+    <path d="m78 100-10 9 10 9m15-18 10 9-10 9m-8-22-5 27M362 142l-10 9 10 9m15-18 10 9-10 9"/>
+  </g>
+  <path d="M160 83C141 83 131 96 125 117L114 159C110 177 117 190 131 193C142 196 151 191 163 177L183 156H257L277 177C289 191 298 196 309 193C323 190 330 177 326 159L315 117C309 96 299 83 280 83Z" fill="#160d28" opacity=".65" transform="translate(0 5)"/>
+  <path d="M160 78C141 78 131 91 125 112L114 154C110 172 117 185 131 188C142 191 151 186 163 172L183 151H257L277 172C289 186 298 191 309 188C323 185 330 172 326 154L315 112C309 91 299 78 280 78Z" fill="url(#shell)" stroke="#d8baff" stroke-width="2"/>
+  <path d="M140 101c5-10 13-15 25-15h110c12 0 20 5 25 15" fill="none" stroke="#f0dcff" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+  <path d="M151 104h12v12h12v12h-12v12h-12v-12h-12v-12h12z" fill="#382451" stroke="#e1c6ff" stroke-width="1.5" stroke-linejoin="round"/>
+  <g fill="#382451" stroke="#d7b4ff" stroke-width="1.5">
+    <circle cx="280" cy="107" r="6"/><circle cx="294" cy="121" r="6"/><circle cx="280" cy="135" r="6"/><circle cx="266" cy="121" r="6"/>
+    <circle cx="196" cy="142" r="8"/><circle cx="244" cy="142" r="8"/>
+  </g>
+  <g fill="url(#face)"><circle cx="280" cy="107" r="3"/><circle cx="294" cy="121" r="3"/><circle cx="280" cy="135" r="3"/><circle cx="266" cy="121" r="3"/></g>
+  <path d="M208 109h8m8 0h8" stroke="#422b62" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#d6b7ff"><circle cx="32" cy="130" r="3"/><circle cx="408" cy="130" r="3"/></g>
+</svg>

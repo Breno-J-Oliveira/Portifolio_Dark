@@ -43,6 +43,8 @@ function setLang(code) {
   vm.runInContext(I18N_SRC, ctx, { filename: "i18n.js" });
   W = ctx.window;
   if (EN()) W.PortfolioI18n.applyData("en", W);
+  W.PORTFOLIO_LANG = code;
+  vm.runInContext(fs.readFileSync(path.join(ROOT, "src/app/data/media.js"), "utf8"), ctx, {filename:"media.js"});
   D = W.PORTFOLIO_DATA; SITE = W.PORTFOLIO_SITE; CERTS = W.PORTFOLIO_CERTIFICATES; RAR = W.PORTFOLIO_RARITIES;
   RECS = W.PORTFOLIO_RECS || []; GH = W.PORTFOLIO_GITHUB; O = D.owner;
   BASE_URL = SITE.url.replace(/\/$/, "");

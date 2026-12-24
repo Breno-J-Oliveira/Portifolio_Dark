@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" role="img" aria-label="Computador Codédex">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#342050"/><stop offset="1" stop-color="#160e27"/></radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#d6b7ff" stroke-opacity=".2"/></pattern>
+    <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#a4f3ed"/><stop offset="1" stop-color="#61cdd7"/></linearGradient>
+  </defs>
+  <rect width="440" height="260" fill="url(#bg)"/>
+  <rect width="440" height="260" fill="url(#grid)"/>
+  <g fill="none" stroke="#d6b7ff" stroke-opacity=".28"><circle cx="220" cy="130" r="108"/><circle cx="220" cy="130" r="91"/></g>
+  <g stroke="#49306f" stroke-width="4" stroke-linejoin="round">
+    <path d="M208 160h24v24h-24z" fill="#b29be4"/>
+    <path d="M171 178h98l19 17H152z" fill="#cdbafa"/>
+    <path d="M152 195h136v12H152z" fill="#8c70c5"/>
+    <rect x="154" y="70" width="132" height="98" rx="8" fill="#d4c1ff"/>
+    <rect x="165" y="81" width="110" height="72" rx="5" fill="url(#screen)"/>
+  </g>
+  <g fill="#49306f">
+    <rect x="188" y="103" width="10" height="14" rx="4"/>
+    <rect x="242" y="103" width="10" height="14" rx="4"/>
+    <path d="M209 126q11 12 22 0" fill="none" stroke="#49306f" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M210 160h20" stroke="#8c70c5" stroke-width="3" stroke-linecap="round"/>
+</svg>

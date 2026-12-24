@@ -44,7 +44,8 @@
       '<button type="button" class="card" data-id="' + esc(c.id) + '" aria-haspopup="dialog" data-cursor="Abrir" aria-label="Abrir certificado ' + esc(c.title) + ", raridade " + esc(label) + '">' +
       '<span class="card-frame"><span class="card-face">' +
       '<span class="card-top"><span class="rar">' + esc(label) + '</span><span class="yr">' + (c.example ? "exemplo" : esc(c.year)) + "</span></span>" +
-      '<span class="card-art"><span class="emblem">' + emblem(c, c.id) + "</span></span>" +
+      (c.logo ? '<span class="card-art card-art--image ' + (c.artwork ? "card-art--artwork" : "card-art--logo") + '"><img class="card-cover" src="' + esc((window.PORTFOLIO_BASE || "") + c.logo) + '" alt="" loading="lazy"></span>' :
+        '<span class="card-art"><span class="emblem">' + emblem(c, c.id) + '</span></span>') +
       '<span class="card-info"><strong class="card-title">' + esc(c.title) + '</strong><span class="card-school">' + esc(c.school) + "</span></span>" +
       '<span class="card-foot"><span class="st ' + (done ? "is-done" : "is-live") + '">' + esc(c.statusLabel) + "</span><span>" + (c.learned.length ? c.learned.length + (c.learned.length === 1 ? (doc.lang.startsWith("en") ? " skill" : " aprendizado") : " aprendizados") : "") + "</span></span>" +
       '<span class="card-foil"></span></span></span></button></div>';
@@ -326,7 +327,7 @@
       '<button class="modal-close" type="button" aria-label="Fechar">' + X_ICON + "</button>" +
       '<div class="car" tabindex="0" role="group" aria-roledescription="carrossel" aria-label="Fotos de ' + esc(c.title) + '">' +
       '<div class="car-bars"></div><div class="car-track"></div>' +
-      '<div class="pane-tabs" role="tablist"><button type="button" role="tab" data-pane="photos" aria-selected="true">Fotos</button></div>' +
+      '' +
       '<div class="c3d-stage" aria-hidden="true"></div>' +
       '<div class="car-cap"><b></b><span></span></div>' +
       '<div class="car-nav"><button type="button" data-prev aria-label="Foto anterior">' + PREV + '</button><button type="button" data-next aria-label="Próxima foto">' + icons.ARROW + "</button></div></div>" +

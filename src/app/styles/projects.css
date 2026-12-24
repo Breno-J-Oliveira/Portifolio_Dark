@@ -326,3 +326,6 @@ html:has(#project-preview[open]){overflow:hidden}
   .pv-head small{font-size:11px}
 }
 @media(max-height:540px){.pv-links,.pv-media{position:static}}
+
+/* Capas que são logotipos mantêm o símbolo inteiro. */
+.show-img:has(img[src*="-logo.webp"]) img,.p-img:has(img[src*="-logo.webp"]) img{object-fit:contain!important;transform:none!important;padding:12px;background:#111}

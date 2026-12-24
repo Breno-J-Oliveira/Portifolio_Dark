@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260"><defs><radialGradient id="bg"><stop stop-color="#34260c"/><stop offset="1" stop-color="#171105"/></radialGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#ffe29a" stroke-opacity=".14"/></pattern></defs>
+<rect width="440" height="260" fill="url(#bg)"/><rect width="440" height="260" fill="url(#grid)"/>
+<g fill="none" stroke="#ffe29a" stroke-opacity=".24"><circle cx="220" cy="130" r="112"/><circle cx="220" cy="130" r="94"/><path d="M12 130h65m286 0h65M220 4v15m0 222v15"/></g><g>
+<rect x="112" y="96" width="216" height="68" rx="3" fill="#e34a38" stroke="#ffe29a" stroke-width="3"/>
+<g stroke="#fff3ce" stroke-width="3" stroke-linecap="round">
+<path d="M122 116h24m-24 14h18m-18 14h24M294 116h24m-18 14h18m-24 14h24"/>
+</g>
+<text x="220" y="131" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-weight="900" font-size="37" fill="#fff3ce">SENAI</text>
+</g></svg>

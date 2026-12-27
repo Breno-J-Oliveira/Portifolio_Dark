@@ -47,6 +47,11 @@ function setLang(code) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, "src/app/data/media.js"), "utf8"), ctx, {filename:"media.js"});
   D = W.PORTFOLIO_DATA; SITE = W.PORTFOLIO_SITE; CERTS = W.PORTFOLIO_CERTIFICATES; RAR = W.PORTFOLIO_RARITIES;
   RECS = W.PORTFOLIO_RECS || []; GH = W.PORTFOLIO_GITHUB; O = D.owner;
+  // Vercel supplies the deployment hostname during its build.
+  const vercelHost = process.env.VERCEL_ENV === "production"
+    ? (process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL)
+    : process.env.VERCEL_URL;
+  if (process.env.VERCEL && vercelHost) SITE.url = "https://" + vercelHost;
   BASE_URL = SITE.url.replace(/\/$/, "");
   allSkills = Object.values(D.skills).flat();
   projects = D.projects;

@@ -20,6 +20,58 @@
   if (!D) return;
 
   var meta = {
+"coding-agent-harness": {
+  "year": 2026,
+  "kind": "repo",
+  "featured": false,
+  "badges": [
+    "personal"
+  ]
+},
+"senai-bank": {
+  "year": 2026,
+  "kind": "repo",
+  "featured": false,
+  "badges": [
+    "academic"
+  ]
+},
+"plano-testes-software": {
+  "year": 2026,
+  "kind": "repo",
+  "featured": false,
+  "badges": [
+    "noai",
+    "course"
+  ]
+},
+"sistemx": {
+  "year": 2026,
+  "kind": "repo",
+  "featured": false,
+  "badges": [
+    "academic",
+    "team"
+  ]
+},
+"studentid": {
+  "year": 2026,
+  "kind": "repo",
+  "featured": false,
+  "badges": [
+    "noai",
+    "course"
+  ]
+},
+"saeb": {
+  "year": 2026,
+  "kind": "repo",
+  "featured": false,
+  "badges": [
+    "noai",
+    "academic"
+  ]
+},
   "nexly": {
     "publicUrl": "https://nexly-web.vercel.app/",
     "year": 2026,

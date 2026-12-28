@@ -40,6 +40,143 @@
       polyglot: { title: "Languages", subtitle: "Communication and learning", languages: [{ name: "Portuguese", level: "Native" }, { name: "English", level: "Basic · technical reading" }] },
       rarities: { legendary: { label: "Legendary", plural: "Legendary", note: "Main degree" }, epic: { label: "Epic", plural: "Epic", note: "Featured courses" }, uncommon: { label: "Uncommon", plural: "Uncommon", note: "Basic courses" } },
       projects: {
+"coding-agent-harness": {
+  "desc": "A workflow for Codex and Claude Code that connects MVP scoping to delivery review, with human direction and acceptance criteria.",
+  "longDesc": "I created Coding Agent Harness to organize coding agents across software projects. It brings together profiles, skills and tools for scoping, implementation and verification.\n\nA local queue tracks dependencies, evidence and acceptance. The person responsible reviews decisions and results before proceeding.",
+  "status": "Personal project",
+  "categoryLabel": "Software engineering",
+  "galleryLabels": [
+    "Project presentation",
+    "Human-directed workflow",
+    "Engineering coverage"
+  ],
+  "mediaNote": "Repository captures and illustrations identified in the captions.",
+  "case": {
+    "role": "Orchestration structure and documentation",
+    "team": "Personal project",
+    "problem": "Multi-stage agent workflows need shared context, clear responsibilities and observable acceptance criteria.",
+    "solution": "I organized a per-project workflow for Codex and Claude Code, with profiles and skills selected for the task.",
+    "decisions": [
+      "I separated essential skills from specialty packs so only the needed resources are activated.",
+      "I documented skill provenance and hash checks, along with execution records, resumption and acceptance."
+    ],
+    "result": "The repository includes installation, queue operation and validation guides. Each run requires human review."
+  }
+},
+"senai-bank": {
+  "desc": "An academic mobile finance app with a dashboard, transactions and statements, built with React Native and SQLite.",
+  "longDesc": "SENAI Bank simulates an educational banking workflow. The app includes email and PIN format validation, income and expense entry, statements and a balance dashboard.\n\nIts SQLite model connects customers, accounts and transactions. The documentation covers SQL queries and primary and foreign keys.",
+  "status": "Academic project",
+  "categoryLabel": "Mobile",
+  "galleryLabels": [
+    "Dashboard illustration based on the source code"
+  ],
+  "mediaNote": "Repository captures and illustrations identified in the captions.",
+  "case": {
+    "role": "Mobile interface and relational modeling",
+    "team": "Academic project · SENAI",
+    "problem": "The exercise calls for recording transactions and viewing account balances on a mobile interface.",
+    "solution": "The app organizes access, the financial dashboard, transaction entry and statements into navigable screens.",
+    "decisions": [
+      "The data model relates customers, accounts and transactions through primary and foreign keys.",
+      "SQLite stores data locally. The dashboard calculates income, expenses and balance from transactions."
+    ],
+    "result": "The repository documents Expo setup, tables and sample SQL queries. The dashboard image is an illustration based on the source code."
+  }
+},
+"plano-testes-software": {
+  "desc": "A test plan and GOT matrix for an e-commerce checkout, covering six discount, shipping and cart-validation scenarios.",
+  "longDesc": "This exercise applies black-box testing to shopping cart totals. The plan identifies business rules, expected results and boundary cases.\n\nThe README records a Jest stage and subsequent fixes. In the version reviewed, the cart code still contains intentional faults and the referenced Jest suite is absent. The images preserve the documented history.",
+  "status": "Academic exercise",
+  "categoryLabel": "Software quality",
+  "galleryLabels": [
+    "Jest result recorded in the README",
+    "Automated run recorded in the README",
+    "Manual black-box execution",
+    "Initial run with failures"
+  ],
+  "mediaNote": "Repository captures and illustrations identified in the captions.",
+  "case": {
+    "role": "Test planning and execution",
+    "team": "Academic exercise",
+    "problem": "Discount, shipping and rounding rules can produce incorrect totals at boundary values.",
+    "solution": "I structured a test plan and GOT matrix to compare expected and actual results across six checkout scenarios.",
+    "decisions": [
+      "The cases cover the R$ 100 shipping boundary, the PROMO10 coupon, invalid input, rounding and paid shipping.",
+      "The manual Node.js run logs results. The README images show the documented progression with Jest."
+    ],
+    "result": "The manual run of the reviewed version differed from expectations at the shipping boundary and for the discount. The referenced automated suite is absent from the repository."
+  }
+},
+"sistemx": {
+  "desc": "An academic inventory dashboard with an Express API, SQLite, stock indicators and total inventory value.",
+  "longDesc": "Our SENAI technical-course team built SistemX to organize small-business inventory. The interface lists products, shows categories and highlights items with fewer than five units.\n\nThe Node.js server exposes routes to list, create and delete products. The interface also offers editing, which still requires a PUT route on the server.",
+  "status": "Academic project",
+  "categoryLabel": "Full Stack",
+  "galleryLabels": [
+    "SistemX inventory dashboard"
+  ],
+  "mediaNote": "Repository captures and illustrations identified in the captions.",
+  "case": {
+    "role": "Team development",
+    "team": "Mariana F. Nascimento, Gustavo Barreto, Vinicius Vila Nova and Nicolas Tukaze",
+    "problem": "Small inventories need a shared product list and clear low-stock indicators.",
+    "solution": "Our team built a web dashboard connected to an Express API with SQLite persistence.",
+    "decisions": [
+      "The database stores each product's name, price, category and quantity.",
+      "The interface calculates inventory value from price and quantity and flags stock below five units."
+    ],
+    "result": "The available code implements listing, creation and deletion. Editing is present in the interface and depends on the server's PUT route."
+  }
+},
+"studentid": {
+  "desc": "A mobile student-identification prototype with live form updates, background switching and field reset.",
+  "longDesc": "I developed StudentID as an individual React Native and Expo exercise. The screen accepts a name and course and immediately displays the entered information.\n\nThe exercise uses native components, useState and StyleSheet. Controls change the background color and clear the fields.",
+  "status": "Completed",
+  "categoryLabel": "Mobile",
+  "galleryLabels": [
+    "StudentID interface capture",
+    "Illustration of inputs and output"
+  ],
+  "mediaNote": "Repository captures and illustrations identified in the captions.",
+  "case": {
+    "role": "Mobile interface development",
+    "team": "Individual exercise",
+    "problem": "The exercise calls for a simple screen to identify a student and review entered information.",
+    "solution": "I built a form with a live name and course preview, background switching and field reset.",
+    "decisions": [
+      "I used useState to synchronize input values and background color with the interface.",
+      "I organized styles with StyleSheet and separated the color and reset actions."
+    ],
+    "result": "The README describes four functional checks for the form and buttons."
+  }
+},
+"saeb": {
+  "desc": "An academic PHP and MySQL school management system for student, guardian and meeting records.",
+  "longDesc": "EscolaConecta adapts a repair-shop application to a school setting. It links students and guardians and organizes meeting schedules and history.\n\nThe dashboard shows totals and upcoming meetings. The documentation covers local XAMPP setup and identifies security limitations to address before public deployment.",
+  "status": "Academic project",
+  "categoryLabel": "Full Stack",
+  "galleryLabels": [
+    "Main dashboard",
+    "Student records",
+    "Guardians · details hidden",
+    "Scheduling",
+    "History",
+    "Login screen"
+  ],
+  "mediaNote": "Project captures. Identification and contact details are hidden in the guardians image.",
+  "case": {
+    "role": "Web and database development",
+    "team": "Academic project",
+    "problem": "School staff need to consult related records and track scheduled meetings in one place.",
+    "solution": "I adapted a PHP application to manage students, guardians and meetings with MySQL.",
+    "decisions": [
+      "The application uses PHP sessions and password hashing and verification functions.",
+      "Main operations use prepared statements. The README identifies needed improvements in authorization, CSRF protection and encryption-key management."
+    ],
+    "result": "The repository includes the application, database structure and local setup instructions. This teaching version should not be used with real personal data."
+  }
+},
   "nexly": {
     "desc": "I developed APIs and business rules connecting scheduling, inventory and sales in a multi-tenant application.",
     "longDesc": "For my SENAI capstone, I focused on the backend using NestJS, TypeScript, Prisma and PostgreSQL.\n\nI implemented rules to deduct supplies when an appointment is completed and worked on authentication and tenant isolation.",

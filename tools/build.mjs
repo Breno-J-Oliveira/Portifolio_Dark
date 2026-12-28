@@ -139,7 +139,7 @@ const langSwitch = (href) => EN()
   ? `<a class="lang-sw" href="${href}" hreflang="pt-BR" lang="pt-BR" data-setlang="pt">Português</a>`
   : `<a class="lang-sw" href="${href}" hreflang="en" lang="en" data-setlang="en">English</a>`;
 const langScripts = (rp) => EN()
-  ? `<script src="${rp}src/app/data/i18n-en.js?v=rev3" defer></script>\n  <script src="${rp}src/shared/lib/i18n.js" defer></script>` : "";
+  ? `<script src="${rp}src/app/data/i18n-en.js?v=projects6" defer></script>\n  <script src="${rp}src/shared/lib/i18n.js" defer></script>` : "";
 const langGlobals = (rp) => `<script>window.PORTFOLIO_BASE=${JSON.stringify(rp)};window.PORTFOLIO_LANG="${LANG.code}";window.PORTFOLIO_PROJ="${LANG.dir}"</script>`;
 
 const write = (rel, data) => {

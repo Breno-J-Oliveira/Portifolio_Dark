@@ -369,14 +369,16 @@
   if (CV.available && CV.file) {
     var isEn = document.documentElement.lang.toLowerCase().startsWith("en");
     var labels = isEn ? {
-      title: "Download résumé", hint: "Choose a file format.", pdf: "PDF · Ready to share", word: "Word · Editable document", close: "Close"
+      title: "Download résumé", hint: "Choose a file format.", pdf: "PDF", word: "Word", close: "Close"
     } : {
-      title: "Baixar currículo", hint: "Escolha o formato do arquivo.", pdf: "PDF · Pronto para compartilhar", word: "Word · Documento editável", close: "Fechar"
+      title: "Baixar currículo", hint: "Escolha o formato do arquivo.", pdf: "PDF", word: "Word", close: "Fechar"
     };
     var picker = document.createElement("dialog");
     picker.className = "cv-picker";
     picker.setAttribute("aria-labelledby", "cv-picker-title");
-    picker.innerHTML = '<div class="cv-picker-head"><h2 id="cv-picker-title"></h2><button type="button" class="cv-picker-close">×</button></div><p class="cv-picker-hint"></p><div class="cv-picker-options"></div>';
+    var fileIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v6h5M9 13h7M9 17h5"/></svg>';
+    var downloadIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>';
+    picker.innerHTML = '<div class="cv-picker-head"><div class="cv-picker-heading"><span class="cv-picker-icon">' + fileIcon + '</span><h2 id="cv-picker-title"></h2></div><button type="button" class="cv-picker-close" autofocus>\u00d7</button></div><p class="cv-picker-hint"></p><div class="cv-picker-options"></div>';
     picker.querySelector("h2").textContent = labels.title;
     picker.querySelector(".cv-picker-hint").textContent = labels.hint;
     var close = picker.querySelector("button");
@@ -388,10 +390,13 @@
       var link = document.createElement("a");
       link.href = BASE + item[0];
       link.download = item[0].split("/").pop();
-      var badge = document.createElement("span");
-      badge.className = "cv-picker-badge"; badge.textContent = item[2];
-      var label = document.createElement("span"); label.textContent = item[1];
-      link.append(badge, label);
+      link.className = "cv-picker-option";
+      var icon = document.createElement("span");
+      icon.className = "cv-picker-file"; icon.innerHTML = fileIcon;
+      var label = document.createElement("span"); label.className = "cv-picker-label"; label.textContent = item[1];
+      var arrow = document.createElement("span");
+      arrow.className = "cv-picker-arrow"; arrow.innerHTML = downloadIcon;
+      link.append(icon, label, arrow);
       link.addEventListener("click", function () { picker.close(); });
       options.appendChild(link);
     });

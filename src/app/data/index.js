@@ -1450,12 +1450,12 @@
 // Indicadores derivados do cadastro e da última coleta pública do GitHub.
 window.PORTFOLIO_METRICS = function (data, github, english, today) {
   var now = today || new Date(), start = new Date(data.experienceStart + "T00:00:00Z");
-  var years = now.getUTCFullYear() - start.getUTCFullYear();
-  if (now.getUTCMonth() < start.getUTCMonth() || (now.getUTCMonth() === start.getUTCMonth() && now.getUTCDate() < start.getUTCDate())) years--;
+  // Conta os anos-calendario em que houve atuacao, incluindo o ano de inicio.
+  var years = now < start ? 0 : now.getUTCFullYear() - start.getUTCFullYear() + 1;
   var ids = new Set(data.projects.filter(function (p) { return !p.example; }).map(function (p) { return p.id; }));
   var commits = github && github.totals && github.totals.commits;
   return [
-    {value: Math.max(0, years), label: english ? "Years of experience" : "Anos de experiência"},
+    {value: Math.max(0, years), label: english ? "Experience · calendar years" : "Anos de experiência · calendário"},
     {value: ids.size, label: english ? "Projects and exercises" : "Projetos e estudos"},
     {value: typeof commits === "number" ? commits : null, label: english ? "Public commits · 12 months" : "Commits públicos · 12 meses"}
   ];

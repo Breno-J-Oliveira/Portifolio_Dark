@@ -12,7 +12,7 @@
     data: {
       owner: {role:"Junior Full Stack Developer", location:"Santo André, SP · Brazil", tagline:"Web applications from database to interface", bio:"I’m looking for my first junior full stack or back-end role. I build APIs with Node.js, NestJS and TypeScript, and interfaces with React and Next.js.", bioLong:"I’m from Santo André and earned my technical diploma in Systems Development at SENAI A. Jacob Lafer. I enjoy figuring out what happens behind the scenes, testing ideas and learning from others. I want to pursue a career in back-end development, and I also enjoy building user interfaces."},
       skillCategories: {"languages": "Programming Languages", "frameworks": "Frameworks, Runtimes & Platforms", "database": "Databases, Caching & ORM", "security": "Security & Authentication", "frontend": "Frontend & UI", "devops": "DevOps, CI/CD & Tools", "libraries": "Libraries & Testing", "devices": "Embedded & IoT", "architecture": "Architecture & Engineering Patterns", "ai": "Artificial Intelligence"},
-      stats: [{label:"Years of experience"},{label:"Projects and exercises"},{label:"Public commits · 12 months"}],
+      stats: [{label:"Experience · calendar years"},{label:"Projects and exercises"},{label:"Public commits · 12 months"}],
       skills: {architecture:["MVC", "OOP", "SOLID", "Design Patterns", "Clean Code", "Monorepo", "Multi-tenancy", "Microservices", "APIs REST", "JSON", "CSV", "TDD", "Scrum", "Design Thinking"]},
       timeline: [{
   "period": "Present",

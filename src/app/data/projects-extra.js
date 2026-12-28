@@ -98,7 +98,7 @@
     "featured": true,
     "kind": "repo",
     "badges": [
-      "academic"
+      "noai",      "academic"
     ],
     "start": "2026-09",
     "end": "2026-10"
@@ -128,7 +128,7 @@
     "featured": false,
     "kind": "repo",
     "badges": [
-      "personal"
+      "noai",      "personal"
     ]
   },
   "isobara": {
@@ -159,7 +159,7 @@
     "featured": false,
     "kind": "repo",
     "badges": [
-      "academic"
+      "noai",      "academic"
     ],
     "start": "2026-11",
     "end": "2026-12"
@@ -169,7 +169,7 @@
     "featured": false,
     "kind": "repo",
     "badges": [
-      "academic"
+      "noai",      "academic"
     ]
   },
   "orbitek": {
@@ -185,7 +185,7 @@
     "featured": false,
     "kind": "repo",
     "badges": [
-      "course"
+      "noai",      "course"
     ]
   },
   "senai-pcd": {
@@ -193,7 +193,7 @@
     "featured": false,
     "kind": "repo",
     "badges": [
-      "academic"
+      "noai",      "academic"
     ]
   },
   "sapiens": {
@@ -209,7 +209,7 @@
     "featured": false,
     "kind": "repo",
     "badges": [
-      "academic"
+      "noai",      "academic"
     ]
   },
   "estudos-java": {
@@ -253,7 +253,7 @@
     "featured": false,
     "kind": "repo",
     "badges": [
-      "course"
+      "noai",      "course"
     ]
   },
   "python-fizzbuzz": {

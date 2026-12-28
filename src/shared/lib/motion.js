@@ -367,8 +367,49 @@
   var SITE = window.PORTFOLIO_SITE || {}, CV = SITE.resume || {}, BASE = window.PORTFOLIO_BASE || "";
   var cvCard = $("#curriculo"), cvDown = $("#cv-download"), cvView = $("#cv-view"), cvStatus = $("#cv-status");
   if (CV.available && CV.file) {
-    $$("[data-cv]").forEach(function (a) { a.href = BASE + CV.file; a.setAttribute("download", ""); });
-    if (cvDown) { cvDown.href = BASE + CV.file; cvDown.setAttribute("download", ""); }
+    var isEn = document.documentElement.lang.toLowerCase().startsWith("en");
+    var labels = isEn ? {
+      title: "Download résumé", hint: "Choose a file format.", pdf: "PDF · Ready to share", word: "Word · Editable document", close: "Close"
+    } : {
+      title: "Baixar currículo", hint: "Escolha o formato do arquivo.", pdf: "PDF · Pronto para compartilhar", word: "Word · Documento editável", close: "Fechar"
+    };
+    var picker = document.createElement("dialog");
+    picker.className = "cv-picker";
+    picker.setAttribute("aria-labelledby", "cv-picker-title");
+    picker.innerHTML = '<div class="cv-picker-head"><h2 id="cv-picker-title"></h2><button type="button" class="cv-picker-close">×</button></div><p class="cv-picker-hint"></p><div class="cv-picker-options"></div>';
+    picker.querySelector("h2").textContent = labels.title;
+    picker.querySelector(".cv-picker-hint").textContent = labels.hint;
+    var close = picker.querySelector("button");
+    close.setAttribute("aria-label", labels.close);
+    close.addEventListener("click", function () { picker.close(); });
+    var options = picker.querySelector(".cv-picker-options");
+    [[CV.file, labels.pdf, "PDF"], [CV.docx, labels.word, "DOCX"]].forEach(function (item) {
+      if (!item[0]) return;
+      var link = document.createElement("a");
+      link.href = BASE + item[0];
+      link.download = item[0].split("/").pop();
+      var badge = document.createElement("span");
+      badge.className = "cv-picker-badge"; badge.textContent = item[2];
+      var label = document.createElement("span"); label.textContent = item[1];
+      link.append(badge, label);
+      link.addEventListener("click", function () { picker.close(); });
+      options.appendChild(link);
+    });
+    document.body.appendChild(picker);
+    var trigger = null;
+    picker.addEventListener("close", function () { if (trigger) trigger.focus(); });
+    picker.addEventListener("click", function (e) { if (e.target === picker) {
+      var r = picker.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) picker.close();
+    } });
+    $$(".cv-actions #cv-download, [data-cv]").forEach(function (a) {
+      a.href = BASE + CV.file;
+      a.removeAttribute("download");
+      a.addEventListener("click", function (e) {
+        if (!picker.showModal) return;
+        e.preventDefault(); trigger = a; picker.showModal();
+      });
+    });
     if (cvView) { cvView.href = BASE + CV.file; cvView.hidden = false; }
     if (cvStatus) { cvStatus.textContent = CV.updated ? "Atualizado em " + CV.updated : "Atualizado"; cvStatus.classList.add("is-ok"); }
   } else if (cvCard) {

@@ -10,7 +10,8 @@
 
     // Currículo: coloque o PDF em assets/curriculo/ e mude available para true.
     resume: {
-      file: "assets/curriculo/Breno-J-Oliveira-Curriculo.pdf",
+      file: "assets/curriculo/Breno-Oliveira-CV.pdf",
+      docx: "assets/curriculo/Breno-Oliveira-CV.docx",
       available: true,
       updated: "12/2026" // ex.: "2026-12"
     },

@@ -13,7 +13,7 @@
       file: "assets/curriculo/Breno-Oliveira-CV.pdf",
       docx: "assets/curriculo/Breno-Oliveira-CV.docx",
       available: true,
-      updated: "12/2026" // ex.: "2026-12"
+      updated: "27/12/2026" // ex.: "2026-12"
     },
 
     // Formulário de contato (preenchido na etapa do formulário)

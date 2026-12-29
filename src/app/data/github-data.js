@@ -1,43 +1,15 @@
 window.PORTFOLIO_GITHUB = {
  "user": "Breno-J-Oliveira",
- "generatedAt": "2026-12-24T03:05:01.224Z",
+ "generatedAt": "2026-12-29T11:52:57.425Z",
  "totals": {
   "repos": 79,
-  "stars": 25,
-  "contributions": 925,
-  "commits": 714,
+  "stars": 34,
+  "contributions": 956,
+  "commits": 745,
   "prs": 8,
   "issues": 0
  },
  "days": [
-  {
-   "date": "2025-12-21",
-   "count": 0
-  },
-  {
-   "date": "2025-12-22",
-   "count": 0
-  },
-  {
-   "date": "2025-12-23",
-   "count": 0
-  },
-  {
-   "date": "2025-12-24",
-   "count": 0
-  },
-  {
-   "date": "2025-12-25",
-   "count": 0
-  },
-  {
-   "date": "2025-12-26",
-   "count": 0
-  },
-  {
-   "date": "2025-12-27",
-   "count": 0
-  },
   {
    "date": "2025-12-28",
    "count": 0
@@ -1484,7 +1456,27 @@ window.PORTFOLIO_GITHUB = {
   },
   {
    "date": "2026-12-24",
+   "count": 2
+  },
+  {
+   "date": "2026-12-25",
    "count": 0
+  },
+  {
+   "date": "2026-12-26",
+   "count": 0
+  },
+  {
+   "date": "2026-12-27",
+   "count": 13
+  },
+  {
+   "date": "2026-12-28",
+   "count": 13
+  },
+  {
+   "date": "2026-12-29",
+   "count": 3
   }
  ],
  "repos": [
@@ -1493,8 +1485,16 @@ window.PORTFOLIO_GITHUB = {
    "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
    "desc": "",
    "lang": "JavaScript",
-   "stars": 0,
-   "pushed": "2026-12-24T00:16:28Z"
+   "stars": 1,
+   "pushed": "2026-12-29T11:52:45Z"
+  },
+  {
+   "name": "Portfolio-Galaxia",
+   "url": "https://github.com/Breno-J-Oliveira/Portfolio-Galaxia",
+   "desc": "",
+   "lang": "CSS",
+   "stars": 1,
+   "pushed": "2026-12-29T11:49:02Z"
   },
   {
    "name": "Breno-J-Oliveira",
@@ -1502,7 +1502,7 @@ window.PORTFOLIO_GITHUB = {
    "desc": "",
    "lang": "JavaScript",
    "stars": 1,
-   "pushed": "2026-12-23T18:22:46Z"
+   "pushed": "2026-12-29T05:13:53Z"
   },
   {
    "name": "Zenith",
@@ -1517,7 +1517,7 @@ window.PORTFOLIO_GITHUB = {
    "url": "https://github.com/Breno-J-Oliveira/isobara-weather",
    "desc": "Aplicação de linha de comando em Python para consultar condições meteorológicas e previsões de 7 dias via Open-Meteo, analisar temperaturas, armazenar histórico em CSV e gerar gráficos com Matplotlib.",
    "lang": "Python",
-   "stars": 0,
+   "stars": 1,
    "pushed": "2026-12-19T12:35:23Z"
   },
   {
@@ -1527,14 +1527,6 @@ window.PORTFOLIO_GITHUB = {
    "lang": "TypeScript",
    "stars": 1,
    "pushed": "2026-12-12T00:43:43Z"
-  },
-  {
-   "name": "NexusTech",
-   "url": "https://github.com/Breno-J-Oliveira/NexusTech",
-   "desc": "",
-   "lang": "TypeScript",
-   "stars": 1,
-   "pushed": "2026-12-09T01:58:05Z"
   }
  ],
  "languageRepos": 6,

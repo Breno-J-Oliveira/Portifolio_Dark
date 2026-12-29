@@ -5,7 +5,7 @@ on:
   push: { branches: [main] }
   schedule: [{ cron: "0 3 * * *" }]
   workflow_dispatch:
-permissions: { contents: read, pages: write, id-token: write }
+permissions: { contents: write, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
   build:
@@ -20,6 +20,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # opcional: crie um token pessoal (read:user) e salve como GH_PAT para incluir contribuições privadas
           GH_PAT: ${{ secrets.GH_PAT }}
+      - name: Registrar os dados para a hospedagem conectada
+        run: |
+          if git diff --quiet -- src/app/data/github-data.js; then
+            echo "Os dados já estão atualizados."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/app/data/github-data.js
+          git commit -m "chore: atualiza atividade do GitHub"
+          git push
       - name: Gerar o site
         run: node tools/build.mjs
       - uses: actions/upload-pages-artifact@v3

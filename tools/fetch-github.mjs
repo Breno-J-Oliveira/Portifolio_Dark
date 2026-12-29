@@ -77,9 +77,16 @@ async function main() {
   const range = out.days[0].date + ".." + out.days.at(-1).date;
   for (const [key, type, filter] of [["commits","commits","author-date:"], ["prs","issues","is:pr created:"], ["issues","issues","is:issue created:"]]) {
     const q = encodeURIComponent(`author:${USER} is:public ${filter}${range}`);
-    const result = await (await request(`https://api.github.com/search/${type}?per_page=1&q=${q}`, {headers:H})).json();
-    if (result.incomplete_results) throw new Error("Busca incompleta: " + key);
-    out.totals[key] = result.total_count;
+    try {
+      const result = await (await request(`https://api.github.com/search/${type}?per_page=1&q=${q}`, {headers:H})).json();
+      if (result.incomplete_results || typeof result.total_count !== "number") {
+        console.warn("Busca incompleta; omitindo a métrica desta atualização:", key);
+        continue;
+      }
+      out.totals[key] = result.total_count;
+    } catch (error) {
+      console.warn("Não foi possível atualizar a métrica; omitindo:", key, error.message);
+    }
   }
   const content = "window.PORTFOLIO_GITHUB = " + JSON.stringify(out,null,1) + ";\n";
   const preview = path.join(ROOT,"dist/src/app/data/github-data.js");

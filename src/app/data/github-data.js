@@ -1,11 +1,11 @@
 window.PORTFOLIO_GITHUB = {
  "user": "Breno-J-Oliveira",
- "generatedAt": "2026-12-29T12:03:53.447Z",
+ "generatedAt": "2026-12-30T10:22:22.600Z",
  "totals": {
   "repos": 79,
   "stars": 34,
   "contributions": 957,
-  "commits": 745,
+  "commits": 746,
   "prs": 8,
   "issues": 0
  },
@@ -1477,32 +1477,36 @@ window.PORTFOLIO_GITHUB = {
   {
    "date": "2026-12-29",
    "count": 4
+  },
+  {
+   "date": "2026-12-30",
+   "count": 0
   }
  ],
  "repos": [
-  {
-   "name": "Portifolio_Dark",
-   "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
-   "desc": "",
-   "lang": "JavaScript",
-   "stars": 1,
-   "pushed": "2026-12-29T12:03:39Z"
-  },
-  {
-   "name": "Portfolio-Galaxia",
-   "url": "https://github.com/Breno-J-Oliveira/Portfolio-Galaxia",
-   "desc": "",
-   "lang": "CSS",
-   "stars": 1,
-   "pushed": "2026-12-29T11:49:02Z"
-  },
   {
    "name": "Breno-J-Oliveira",
    "url": "https://github.com/Breno-J-Oliveira/Breno-J-Oliveira",
    "desc": "",
    "lang": "JavaScript",
    "stars": 1,
-   "pushed": "2026-12-29T05:13:53Z"
+   "pushed": "2026-12-30T06:46:51Z"
+  },
+  {
+   "name": "Portifolio_Dark",
+   "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
+   "desc": "",
+   "lang": "JavaScript",
+   "stars": 1,
+   "pushed": "2026-12-29T12:03:57Z"
+  },
+  {
+   "name": "Portfolio-Galaxia",
+   "url": "https://github.com/Breno-J-Oliveira/Portfolio-Galaxia",
+   "desc": "",
+   "lang": "JavaScript",
+   "stars": 1,
+   "pushed": "2026-12-29T11:49:02Z"
   },
   {
    "name": "Zenith",

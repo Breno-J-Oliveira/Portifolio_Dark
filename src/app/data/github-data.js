@@ -1,10 +1,10 @@
 window.PORTFOLIO_GITHUB = {
  "user": "Breno-J-Oliveira",
- "generatedAt": "2026-12-30T10:22:22.600Z",
+ "generatedAt": "2026-12-31T09:23:14.667Z",
  "totals": {
-  "repos": 79,
-  "stars": 34,
-  "contributions": 957,
+  "repos": 78,
+  "stars": 33,
+  "contributions": 941,
   "commits": 746,
   "prs": 8,
   "issues": 0
@@ -768,11 +768,11 @@ window.PORTFOLIO_GITHUB = {
   },
   {
    "date": "2026-07-05",
-   "count": 8
+   "count": 6
   },
   {
    "date": "2026-07-06",
-   "count": 32
+   "count": 30
   },
   {
    "date": "2026-07-07",
@@ -780,11 +780,11 @@ window.PORTFOLIO_GITHUB = {
   },
   {
    "date": "2026-07-08",
-   "count": 15
+   "count": 12
   },
   {
    "date": "2026-07-09",
-   "count": 18
+   "count": 16
   },
   {
    "date": "2026-07-10",
@@ -852,7 +852,7 @@ window.PORTFOLIO_GITHUB = {
   },
   {
    "date": "2026-07-26",
-   "count": 20
+   "count": 17
   },
   {
    "date": "2026-07-27",
@@ -1220,11 +1220,11 @@ window.PORTFOLIO_GITHUB = {
   },
   {
    "date": "2026-10-26",
-   "count": 3
+   "count": 0
   },
   {
    "date": "2026-10-27",
-   "count": 6
+   "count": 5
   },
   {
    "date": "2026-10-28",
@@ -1476,37 +1476,33 @@ window.PORTFOLIO_GITHUB = {
   },
   {
    "date": "2026-12-29",
-   "count": 4
+   "count": 3
   },
   {
    "date": "2026-12-30",
    "count": 0
+  },
+  {
+   "date": "2026-12-31",
+   "count": 1
   }
  ],
  "repos": [
-  {
-   "name": "Breno-J-Oliveira",
-   "url": "https://github.com/Breno-J-Oliveira/Breno-J-Oliveira",
-   "desc": "",
-   "lang": "JavaScript",
-   "stars": 1,
-   "pushed": "2026-12-30T06:46:51Z"
-  },
   {
    "name": "Portifolio_Dark",
    "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
    "desc": "",
    "lang": "JavaScript",
    "stars": 1,
-   "pushed": "2026-12-29T12:03:57Z"
+   "pushed": "2026-12-31T09:22:44Z"
   },
   {
-   "name": "Portfolio-Galaxia",
-   "url": "https://github.com/Breno-J-Oliveira/Portfolio-Galaxia",
+   "name": "Breno-J-Oliveira",
+   "url": "https://github.com/Breno-J-Oliveira/Breno-J-Oliveira",
    "desc": "",
    "lang": "JavaScript",
    "stars": 1,
-   "pushed": "2026-12-29T11:49:02Z"
+   "pushed": "2026-12-31T06:45:19Z"
   },
   {
    "name": "Zenith",
@@ -1531,6 +1527,14 @@ window.PORTFOLIO_GITHUB = {
    "lang": "TypeScript",
    "stars": 1,
    "pushed": "2026-12-12T00:43:43Z"
+  },
+  {
+   "name": "NexusTech",
+   "url": "https://github.com/Breno-J-Oliveira/NexusTech",
+   "desc": "",
+   "lang": "TypeScript",
+   "stars": 1,
+   "pushed": "2026-12-09T01:58:05Z"
   }
  ],
  "languageRepos": 6,

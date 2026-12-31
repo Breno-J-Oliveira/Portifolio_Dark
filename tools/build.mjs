@@ -82,6 +82,7 @@ function headTags({ title, description, canonicalPath, image, imageAlt, type = "
     `<meta charset="utf-8">`.replace(/.*/, ""), // charset já está no template
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}">`,
+    SITE.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleSiteVerification)}">` : "",
     `<meta name="author" content="${esc(O.name)}">`,
     extra.includes('name="robots"') ? "" : `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">`,
     `<meta name="theme-color" content="${SITE.themeColor}">`,

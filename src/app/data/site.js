@@ -2,8 +2,8 @@
 (function () {
   "use strict";
   window.PORTFOLIO_SITE = {
-    // ENDEREÇO PROVISÓRIO: troque pelo domínio final. O gerador usa isso em canonical, sitemap e prévias.
-    url: "https://breno-j-oliveira.github.io/Portifolio_Dark",
+    // Domínio público oficial do portfólio; usado como base de canonical, sitemap e prévias.
+    url: "https://breno-oliveira.vercel.app",
     siteName: "Breno J. Oliveira",
     locale: "pt-BR",
     themeColor: "#09090a",

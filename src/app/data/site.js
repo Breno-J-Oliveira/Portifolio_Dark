@@ -7,6 +7,7 @@
     siteName: "Breno J. Oliveira",
     locale: "pt-BR",
     themeColor: "#09090a",
+    googleSiteVerification: "9sNaa1MbeteiHdhNRIQvT-AJ1Pz3MOxpVjgh_V7aNLQ",
 
     // Currículo: coloque o PDF em assets/curriculo/ e mude available para true.
     resume: {

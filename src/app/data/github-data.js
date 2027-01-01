@@ -1,11 +1,11 @@
 window.PORTFOLIO_GITHUB = {
  "user": "Breno-J-Oliveira",
- "generatedAt": "2026-12-31T10:15:56.143Z",
+ "generatedAt": "2027-01-01T10:44:33.747Z",
  "totals": {
   "repos": 78,
   "stars": 33,
-  "contributions": 943,
-  "commits": 732,
+  "contributions": 944,
+  "commits": 733,
   "prs": 8,
   "issues": 0
  },
@@ -1484,25 +1484,37 @@ window.PORTFOLIO_GITHUB = {
   },
   {
    "date": "2026-12-31",
-   "count": 3
+   "count": 4
+  },
+  {
+   "date": "2027-01-01",
+   "count": 0
   }
  ],
  "repos": [
-  {
-   "name": "Portifolio_Dark",
-   "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
-   "desc": "",
-   "lang": "JavaScript",
-   "stars": 1,
-   "pushed": "2026-12-31T09:32:43Z"
-  },
   {
    "name": "Breno-J-Oliveira",
    "url": "https://github.com/Breno-J-Oliveira/Breno-J-Oliveira",
    "desc": "",
    "lang": "JavaScript",
    "stars": 1,
-   "pushed": "2026-12-31T06:45:19Z"
+   "pushed": "2027-01-01T07:11:56Z"
+  },
+  {
+   "name": "_estudos-java",
+   "url": "https://github.com/Breno-J-Oliveira/_estudos-java",
+   "desc": "",
+   "lang": "Java",
+   "stars": 1,
+   "pushed": "2026-12-31T13:55:28Z"
+  },
+  {
+   "name": "Portifolio_Dark",
+   "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
+   "desc": "",
+   "lang": "JavaScript",
+   "stars": 1,
+   "pushed": "2026-12-31T10:16:00Z"
   },
   {
    "name": "Zenith",
@@ -1527,14 +1539,6 @@ window.PORTFOLIO_GITHUB = {
    "lang": "TypeScript",
    "stars": 1,
    "pushed": "2026-12-12T00:43:43Z"
-  },
-  {
-   "name": "NexusTech",
-   "url": "https://github.com/Breno-J-Oliveira/NexusTech",
-   "desc": "",
-   "lang": "TypeScript",
-   "stars": 1,
-   "pushed": "2026-12-09T01:58:05Z"
   }
  ],
  "languageRepos": 6,

@@ -1,11 +1,11 @@
 window.PORTFOLIO_GITHUB = {
  "user": "Breno-J-Oliveira",
- "generatedAt": "2027-01-01T10:44:33.747Z",
+ "generatedAt": "2027-01-02T09:56:52.381Z",
  "totals": {
   "repos": 78,
   "stars": 33,
-  "contributions": 944,
-  "commits": 733,
+  "contributions": 948,
+  "commits": 737,
   "prs": 8,
   "issues": 0
  },
@@ -1489,16 +1489,36 @@ window.PORTFOLIO_GITHUB = {
   {
    "date": "2027-01-01",
    "count": 0
+  },
+  {
+   "date": "2027-01-02",
+   "count": 4
   }
  ],
  "repos": [
+  {
+   "name": "Zenith",
+   "url": "https://github.com/Breno-J-Oliveira/Zenith",
+   "desc": "",
+   "lang": "TypeScript",
+   "stars": 1,
+   "pushed": "2027-01-02T09:19:24Z"
+  },
   {
    "name": "Breno-J-Oliveira",
    "url": "https://github.com/Breno-J-Oliveira/Breno-J-Oliveira",
    "desc": "",
    "lang": "JavaScript",
    "stars": 1,
-   "pushed": "2027-01-01T07:11:56Z"
+   "pushed": "2027-01-02T06:42:57Z"
+  },
+  {
+   "name": "Portifolio_Dark",
+   "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
+   "desc": "",
+   "lang": "JavaScript",
+   "stars": 1,
+   "pushed": "2027-01-01T10:44:39Z"
   },
   {
    "name": "_estudos-java",
@@ -1507,22 +1527,6 @@ window.PORTFOLIO_GITHUB = {
    "lang": "Java",
    "stars": 1,
    "pushed": "2026-12-31T13:55:28Z"
-  },
-  {
-   "name": "Portifolio_Dark",
-   "url": "https://github.com/Breno-J-Oliveira/Portifolio_Dark",
-   "desc": "",
-   "lang": "JavaScript",
-   "stars": 1,
-   "pushed": "2026-12-31T10:16:00Z"
-  },
-  {
-   "name": "Zenith",
-   "url": "https://github.com/Breno-J-Oliveira/Zenith",
-   "desc": "",
-   "lang": "TypeScript",
-   "stars": 1,
-   "pushed": "2026-12-19T12:49:15Z"
   },
   {
    "name": "isobara-weather",
